@@ -1,0 +1,1081 @@
+complaint_id,complaint_date,complaint_text,product,region,resolution_status
+C00001,2026-04-15,UPI transaction failed but amount was debited from my account,UPI,North,Escalated
+C00002,2026-04-15,"Unable to complete UPI payment, app keeps showing pending",UPI,South,Pending
+C00003,2026-04-15,UPI transaction failed but amount was debited from my account,UPI,North-East,Resolved
+C00004,2026-04-15,UPI PIN authentication keeps failing during payment,UPI,North,Resolved
+C00005,2026-04-15,Online payment failed during checkout but money was deducted,Failed,South,Resolved
+C00006,2026-04-15,Credit card is not working at the POS terminal,Card,North-East,Closed
+C00007,2026-04-15,Credit card is not working at the POS terminal,Card,West,Escalated
+C00008,2026-04-15,My debit card was blocked without any reason given,Card,South,Closed
+C00009,2026-04-15,Fraudulent withdrawal happened from my savings account,Fraud,South,Pending
+C00010,2026-04-15,My KYC verification was rejected without explanation,KYC,North,Closed
+C00011,2026-04-15,My KYC verification was rejected without explanation,KYC,East,Escalated
+C00012,2026-04-15,Loan EMI was deducted twice in the same month,Loan,North,Closed
+C00013,2026-04-15,Loan application was rejected without a valid reason,Loan,West,Resolved
+C00014,2026-04-15,Net banking session keeps timing out during transfer,Internet,North-East,Escalated
+C00015,2026-04-15,Internet banking portal is not loading on any browser,Internet,North-East,Resolved
+C00016,2026-04-15,Unable to login to net banking since yesterday,Internet,North-East,Pending
+C00017,2026-04-15,Customer care executive is not responding to my complaint,Customer,South,Resolved
+C00018,2026-04-15,Complaint has not been resolved even after weeks,Customer,East,Closed
+C00019,2026-04-16,Money deducted but UPI transfer never reached the receiver,UPI,South,Escalated
+C00020,2026-04-16,Money deducted but UPI transfer never reached the receiver,UPI,South,Escalated
+C00021,2026-04-16,UPI transaction failed but amount was debited from my account,UPI,Central,Pending
+C00022,2026-04-16,"Unable to complete UPI payment, app keeps showing pending",UPI,South,Closed
+C00023,2026-04-16,ATM transaction failed and cash was not dispensed,Failed,North-East,Pending
+C00024,2026-04-16,ATM transaction failed and cash was not dispensed,Failed,North,Pending
+C00025,2026-04-16,Card transaction got declined despite sufficient balance,Card,West,Escalated
+C00026,2026-04-16,Account got frozen due to pending KYC re-verification,KYC,South,Closed
+C00027,2026-04-16,There has been a long delay in loan disbursement,Loan,South,Escalated
+C00028,2026-04-16,Internet banking portal is not loading on any browser,Internet,North-East,Escalated
+C00029,2026-04-16,Complaint has not been resolved even after weeks,Customer,Central,Closed
+C00030,2026-04-16,No response from the bank after multiple follow ups,Customer,South,Pending
+C00031,2026-04-16,Complaint has not been resolved even after weeks,Customer,North,Resolved
+C00032,2026-04-17,"Unable to complete UPI payment, app keeps showing pending",UPI,North-East,Pending
+C00033,2026-04-17,UPI PIN authentication keeps failing during payment,UPI,Central,Resolved
+C00034,2026-04-17,Fund transfer has been stuck in processing for two days,Failed,Central,Closed
+C00035,2026-04-17,ATM transaction failed and cash was not dispensed,Failed,Central,Resolved
+C00036,2026-04-17,My debit card was blocked without any reason given,Card,North-East,Escalated
+C00037,2026-04-17,Card transaction got declined despite sufficient balance,Card,North,Escalated
+C00038,2026-04-17,ATM machine swallowed my card during withdrawal,Card,South,Closed
+C00039,2026-04-17,Account got frozen due to pending KYC re-verification,KYC,Central,Pending
+C00040,2026-04-17,My KYC verification was rejected without explanation,KYC,North-East,Escalated
+C00041,2026-04-17,Unable to update KYC documents through the online portal,KYC,South,Escalated
+C00042,2026-04-17,Unable to login to net banking since yesterday,Internet,Central,Escalated
+C00043,2026-04-17,Online banking dashboard shows an incorrect balance,Internet,North,Resolved
+C00044,2026-04-17,Net banking session keeps timing out during transfer,Internet,East,Pending
+C00045,2026-04-17,Branch staff was rude and unhelpful during my visit,Customer,Central,Resolved
+C00046,2026-04-18,UPI PIN authentication keeps failing during payment,UPI,North,Pending
+C00047,2026-04-18,"Unable to complete UPI payment, app keeps showing pending",UPI,North-East,Closed
+C00048,2026-04-18,Online payment failed during checkout but money was deducted,Failed,East,Closed
+C00049,2026-04-18,Online payment failed during checkout but money was deducted,Failed,Central,Pending
+C00050,2026-04-18,ATM transaction failed and cash was not dispensed,Failed,West,Escalated
+C00051,2026-04-18,ATM machine swallowed my card during withdrawal,Card,North,Pending
+C00052,2026-04-18,Credit card is not working at the POS terminal,Card,North,Escalated
+C00053,2026-04-18,Unable to update KYC documents through the online portal,KYC,Central,Pending
+C00054,2026-04-18,My KYC verification was rejected without explanation,KYC,North,Resolved
+C00055,2026-04-18,Unable to update KYC documents through the online portal,KYC,North,Resolved
+C00056,2026-04-18,Loan application was rejected without a valid reason,Loan,Central,Pending
+C00057,2026-04-18,Online banking dashboard shows an incorrect balance,Internet,South,Pending
+C00058,2026-04-18,Online banking dashboard shows an incorrect balance,Internet,South,Closed
+C00059,2026-04-18,Branch staff was rude and unhelpful during my visit,Customer,North,Resolved
+C00060,2026-04-18,Complaint has not been resolved even after weeks,Customer,East,Closed
+C00061,2026-04-19,UPI PIN authentication keeps failing during payment,UPI,North-East,Resolved
+C00062,2026-04-19,UPI transaction failed but amount was debited from my account,UPI,North,Closed
+C00063,2026-04-19,Money deducted but UPI transfer never reached the receiver,UPI,North,Pending
+C00064,2026-04-19,Online payment failed during checkout but money was deducted,Failed,Central,Closed
+C00065,2026-04-19,ATM machine swallowed my card during withdrawal,Card,South,Escalated
+C00066,2026-04-19,I received a phishing call asking for OTP and lost money,Fraud,North,Closed
+C00067,2026-04-19,My KYC verification was rejected without explanation,KYC,North,Resolved
+C00068,2026-04-19,My KYC verification was rejected without explanation,KYC,South,Pending
+C00069,2026-04-19,Video KYC call kept failing during verification,KYC,West,Closed
+C00070,2026-04-19,Unable to login to net banking since yesterday,Internet,South,Closed
+C00071,2026-04-19,Unable to login to net banking since yesterday,Internet,West,Escalated
+C00072,2026-04-19,No response from the bank after multiple follow ups,Customer,West,Closed
+C00073,2026-04-19,Branch staff was rude and unhelpful during my visit,Customer,South,Escalated
+C00074,2026-04-20,UPI transaction failed but amount was debited from my account,UPI,Central,Resolved
+C00075,2026-04-20,Money deducted but UPI transfer never reached the receiver,UPI,North,Resolved
+C00076,2026-04-20,Fund transfer has been stuck in processing for two days,Failed,Central,Pending
+C00077,2026-04-20,NEFT transfer failed and the amount was not refunded,Failed,Central,Resolved
+C00078,2026-04-20,Online payment failed during checkout but money was deducted,Failed,North,Resolved
+C00079,2026-04-20,Credit card is not working at the POS terminal,Card,West,Resolved
+C00080,2026-04-20,Credit card is not working at the POS terminal,Card,Central,Resolved
+C00081,2026-04-20,My debit card was blocked without any reason given,Card,West,Escalated
+C00082,2026-04-20,I received a phishing call asking for OTP and lost money,Fraud,North-East,Escalated
+C00083,2026-04-20,Account got frozen due to pending KYC re-verification,KYC,West,Pending
+C00084,2026-04-20,Loan EMI was deducted twice in the same month,Loan,West,Escalated
+C00085,2026-04-20,Loan application was rejected without a valid reason,Loan,North,Closed
+C00086,2026-04-20,Unable to login to net banking since yesterday,Internet,North,Pending
+C00087,2026-04-20,Net banking session keeps timing out during transfer,Internet,South,Escalated
+C00088,2026-04-20,Unable to login to net banking since yesterday,Internet,South,Escalated
+C00089,2026-04-20,Branch staff was rude and unhelpful during my visit,Customer,West,Escalated
+C00090,2026-04-20,Customer care executive is not responding to my complaint,Customer,North-East,Escalated
+C00091,2026-04-21,UPI transaction failed but amount was debited from my account,UPI,South,Escalated
+C00092,2026-04-21,UPI transaction failed but amount was debited from my account,UPI,North,Pending
+C00093,2026-04-21,Money deducted but UPI transfer never reached the receiver,UPI,East,Pending
+C00094,2026-04-21,Money deducted but UPI transfer never reached the receiver,UPI,South,Escalated
+C00095,2026-04-21,Fund transfer has been stuck in processing for two days,Failed,East,Resolved
+C00096,2026-04-21,NEFT transfer failed and the amount was not refunded,Failed,North-East,Closed
+C00097,2026-04-21,ATM transaction failed and cash was not dispensed,Failed,North,Resolved
+C00098,2026-04-21,Credit card is not working at the POS terminal,Card,North-East,Escalated
+C00099,2026-04-21,Credit card is not working at the POS terminal,Card,North-East,Closed
+C00100,2026-04-21,My card details were used without my permission,Fraud,Central,Resolved
+C00101,2026-04-21,An unauthorized transaction was made on my account,Fraud,North,Pending
+C00102,2026-04-21,My KYC verification was rejected without explanation,KYC,East,Pending
+C00103,2026-04-21,Video KYC call kept failing during verification,KYC,South,Resolved
+C00104,2026-04-21,Account got frozen due to pending KYC re-verification,KYC,East,Resolved
+C00105,2026-04-21,Bank is charging a very high interest rate on my loan,Loan,North-East,Pending
+C00106,2026-04-21,Unable to login to net banking since yesterday,Internet,East,Closed
+C00107,2026-04-21,Internet banking portal is not loading on any browser,Internet,South,Pending
+C00108,2026-04-21,Internet banking portal is not loading on any browser,Internet,West,Resolved
+C00109,2026-04-21,No response from the bank after multiple follow ups,Customer,West,Pending
+C00110,2026-04-22,"Unable to complete UPI payment, app keeps showing pending",UPI,North-East,Resolved
+C00111,2026-04-22,UPI PIN authentication keeps failing during payment,UPI,North,Closed
+C00112,2026-04-22,"Unable to complete UPI payment, app keeps showing pending",UPI,South,Closed
+C00113,2026-04-22,ATM transaction failed and cash was not dispensed,Failed,South,Pending
+C00114,2026-04-22,NEFT transfer failed and the amount was not refunded,Failed,North-East,Pending
+C00115,2026-04-22,Card transaction got declined despite sufficient balance,Card,East,Resolved
+C00116,2026-04-22,Card transaction got declined despite sufficient balance,Card,East,Closed
+C00117,2026-04-22,Fraudulent withdrawal happened from my savings account,Fraud,North,Resolved
+C00118,2026-04-22,Fraudulent withdrawal happened from my savings account,Fraud,South,Escalated
+C00119,2026-04-22,My KYC verification was rejected without explanation,KYC,Central,Closed
+C00120,2026-04-22,Loan EMI was deducted twice in the same month,Loan,West,Resolved
+C00121,2026-04-22,Internet banking portal is not loading on any browser,Internet,East,Resolved
+C00122,2026-04-22,Online banking dashboard shows an incorrect balance,Internet,North,Pending
+C00123,2026-04-22,Complaint has not been resolved even after weeks,Customer,North,Escalated
+C00124,2026-04-22,No response from the bank after multiple follow ups,Customer,North-East,Resolved
+C00125,2026-04-23,Money deducted but UPI transfer never reached the receiver,UPI,Central,Escalated
+C00126,2026-04-23,UPI PIN authentication keeps failing during payment,UPI,East,Closed
+C00127,2026-04-23,Money deducted but UPI transfer never reached the receiver,UPI,Central,Pending
+C00128,2026-04-23,"Unable to complete UPI payment, app keeps showing pending",UPI,West,Closed
+C00129,2026-04-23,Online payment failed during checkout but money was deducted,Failed,Central,Escalated
+C00130,2026-04-23,Fund transfer has been stuck in processing for two days,Failed,Central,Resolved
+C00131,2026-04-23,ATM transaction failed and cash was not dispensed,Failed,East,Pending
+C00132,2026-04-23,Card transaction got declined despite sufficient balance,Card,West,Closed
+C00133,2026-04-23,ATM machine swallowed my card during withdrawal,Card,North-East,Pending
+C00134,2026-04-23,My card details were used without my permission,Fraud,North-East,Pending
+C00135,2026-04-23,An unauthorized transaction was made on my account,Fraud,East,Escalated
+C00136,2026-04-23,Unable to update KYC documents through the online portal,KYC,North-East,Escalated
+C00137,2026-04-23,Internet banking portal is not loading on any browser,Internet,North,Resolved
+C00138,2026-04-23,Complaint has not been resolved even after weeks,Customer,Central,Resolved
+C00139,2026-04-24,UPI PIN authentication keeps failing during payment,UPI,North-East,Pending
+C00140,2026-04-24,UPI PIN authentication keeps failing during payment,UPI,West,Closed
+C00141,2026-04-24,"Unable to complete UPI payment, app keeps showing pending",UPI,South,Resolved
+C00142,2026-04-24,Fund transfer has been stuck in processing for two days,Failed,South,Pending
+C00143,2026-04-24,ATM machine swallowed my card during withdrawal,Card,North,Pending
+C00144,2026-04-24,My debit card was blocked without any reason given,Card,West,Pending
+C00145,2026-04-24,ATM machine swallowed my card during withdrawal,Card,North-East,Escalated
+C00146,2026-04-24,My card details were used without my permission,Fraud,Central,Closed
+C00147,2026-04-24,Video KYC call kept failing during verification,KYC,West,Escalated
+C00148,2026-04-24,Net banking session keeps timing out during transfer,Internet,Central,Closed
+C00149,2026-04-24,Internet banking portal is not loading on any browser,Internet,East,Closed
+C00150,2026-04-24,Unable to login to net banking since yesterday,Internet,North-East,Escalated
+C00151,2026-04-24,No response from the bank after multiple follow ups,Customer,East,Escalated
+C00152,2026-04-25,UPI transaction failed but amount was debited from my account,UPI,South,Pending
+C00153,2026-04-25,"Unable to complete UPI payment, app keeps showing pending",UPI,West,Pending
+C00154,2026-04-25,"Unable to complete UPI payment, app keeps showing pending",UPI,North,Closed
+C00155,2026-04-25,UPI PIN authentication keeps failing during payment,UPI,East,Closed
+C00156,2026-04-25,NEFT transfer failed and the amount was not refunded,Failed,South,Closed
+C00157,2026-04-25,Fund transfer has been stuck in processing for two days,Failed,Central,Resolved
+C00158,2026-04-25,ATM machine swallowed my card during withdrawal,Card,West,Resolved
+C00159,2026-04-25,Card transaction got declined despite sufficient balance,Card,East,Closed
+C00160,2026-04-25,ATM machine swallowed my card during withdrawal,Card,Central,Pending
+C00161,2026-04-25,I received a phishing call asking for OTP and lost money,Fraud,East,Closed
+C00162,2026-04-25,My KYC verification was rejected without explanation,KYC,West,Escalated
+C00163,2026-04-25,Video KYC call kept failing during verification,KYC,North-East,Pending
+C00164,2026-04-25,Bank is charging a very high interest rate on my loan,Loan,Central,Resolved
+C00165,2026-04-25,Unable to login to net banking since yesterday,Internet,North,Closed
+C00166,2026-04-25,Internet banking portal is not loading on any browser,Internet,West,Pending
+C00167,2026-04-25,No response from the bank after multiple follow ups,Customer,West,Escalated
+C00168,2026-04-26,UPI PIN authentication keeps failing during payment,UPI,East,Escalated
+C00169,2026-04-26,UPI PIN authentication keeps failing during payment,UPI,East,Closed
+C00170,2026-04-26,NEFT transfer failed and the amount was not refunded,Failed,West,Resolved
+C00171,2026-04-26,NEFT transfer failed and the amount was not refunded,Failed,East,Pending
+C00172,2026-04-26,My debit card was blocked without any reason given,Card,North-East,Resolved
+C00173,2026-04-26,My debit card was blocked without any reason given,Card,South,Pending
+C00174,2026-04-26,My debit card was blocked without any reason given,Card,Central,Pending
+C00175,2026-04-26,Video KYC call kept failing during verification,KYC,North-East,Resolved
+C00176,2026-04-26,Bank is charging a very high interest rate on my loan,Loan,West,Escalated
+C00177,2026-04-26,Loan EMI was deducted twice in the same month,Loan,South,Resolved
+C00178,2026-04-26,Net banking session keeps timing out during transfer,Internet,North,Resolved
+C00179,2026-04-26,Complaint has not been resolved even after weeks,Customer,West,Pending
+C00180,2026-04-26,Customer care executive is not responding to my complaint,Customer,Central,Pending
+C00181,2026-04-27,Money deducted but UPI transfer never reached the receiver,UPI,North-East,Resolved
+C00182,2026-04-27,UPI transaction failed but amount was debited from my account,UPI,East,Closed
+C00183,2026-04-27,ATM transaction failed and cash was not dispensed,Failed,North,Escalated
+C00184,2026-04-27,NEFT transfer failed and the amount was not refunded,Failed,West,Closed
+C00185,2026-04-27,NEFT transfer failed and the amount was not refunded,Failed,West,Escalated
+C00186,2026-04-27,ATM machine swallowed my card during withdrawal,Card,North-East,Pending
+C00187,2026-04-27,ATM machine swallowed my card during withdrawal,Card,South,Escalated
+C00188,2026-04-27,ATM machine swallowed my card during withdrawal,Card,West,Closed
+C00189,2026-04-27,Fraudulent withdrawal happened from my savings account,Fraud,East,Pending
+C00190,2026-04-27,An unauthorized transaction was made on my account,Fraud,East,Closed
+C00191,2026-04-27,Video KYC call kept failing during verification,KYC,Central,Closed
+C00192,2026-04-27,Loan application was rejected without a valid reason,Loan,West,Escalated
+C00193,2026-04-27,Online banking dashboard shows an incorrect balance,Internet,South,Escalated
+C00194,2026-04-27,No response from the bank after multiple follow ups,Customer,East,Escalated
+C00195,2026-04-27,Customer care executive is not responding to my complaint,Customer,Central,Pending
+C00196,2026-04-28,"Unable to complete UPI payment, app keeps showing pending",UPI,North-East,Closed
+C00197,2026-04-28,UPI PIN authentication keeps failing during payment,UPI,Central,Pending
+C00198,2026-04-28,Fund transfer has been stuck in processing for two days,Failed,North-East,Closed
+C00199,2026-04-28,Fund transfer has been stuck in processing for two days,Failed,North,Resolved
+C00200,2026-04-28,ATM transaction failed and cash was not dispensed,Failed,South,Closed
+C00201,2026-04-28,Credit card is not working at the POS terminal,Card,East,Escalated
+C00202,2026-04-28,ATM machine swallowed my card during withdrawal,Card,Central,Escalated
+C00203,2026-04-28,ATM machine swallowed my card during withdrawal,Card,North-East,Escalated
+C00204,2026-04-28,My card details were used without my permission,Fraud,East,Escalated
+C00205,2026-04-28,Unable to update KYC documents through the online portal,KYC,North,Pending
+C00206,2026-04-28,Account got frozen due to pending KYC re-verification,KYC,North,Pending
+C00207,2026-04-28,Online banking dashboard shows an incorrect balance,Internet,East,Escalated
+C00208,2026-04-28,Branch staff was rude and unhelpful during my visit,Customer,East,Pending
+C00209,2026-04-29,"Unable to complete UPI payment, app keeps showing pending",UPI,East,Resolved
+C00210,2026-04-29,"Unable to complete UPI payment, app keeps showing pending",UPI,East,Resolved
+C00211,2026-04-29,UPI transaction failed but amount was debited from my account,UPI,Central,Escalated
+C00212,2026-04-29,Online payment failed during checkout but money was deducted,Failed,North-East,Closed
+C00213,2026-04-29,NEFT transfer failed and the amount was not refunded,Failed,North,Escalated
+C00214,2026-04-29,Fund transfer has been stuck in processing for two days,Failed,West,Closed
+C00215,2026-04-29,Credit card is not working at the POS terminal,Card,North,Escalated
+C00216,2026-04-29,ATM machine swallowed my card during withdrawal,Card,North,Resolved
+C00217,2026-04-29,My card details were used without my permission,Fraud,North,Resolved
+C00218,2026-04-29,Unable to update KYC documents through the online portal,KYC,Central,Escalated
+C00219,2026-04-29,Unable to login to net banking since yesterday,Internet,Central,Closed
+C00220,2026-04-29,Branch staff was rude and unhelpful during my visit,Customer,Central,Closed
+C00221,2026-04-29,Complaint has not been resolved even after weeks,Customer,West,Escalated
+C00222,2026-04-29,Complaint has not been resolved even after weeks,Customer,East,Resolved
+C00223,2026-04-30,UPI transaction failed but amount was debited from my account,UPI,South,Pending
+C00224,2026-04-30,Money deducted but UPI transfer never reached the receiver,UPI,North-East,Resolved
+C00225,2026-04-30,"Unable to complete UPI payment, app keeps showing pending",UPI,South,Pending
+C00226,2026-04-30,UPI transaction failed but amount was debited from my account,UPI,South,Resolved
+C00227,2026-04-30,Fund transfer has been stuck in processing for two days,Failed,North-East,Closed
+C00228,2026-04-30,ATM transaction failed and cash was not dispensed,Failed,North,Pending
+C00229,2026-04-30,Card transaction got declined despite sufficient balance,Card,North-East,Closed
+C00230,2026-04-30,My debit card was blocked without any reason given,Card,North-East,Pending
+C00231,2026-04-30,I received a phishing call asking for OTP and lost money,Fraud,West,Resolved
+C00232,2026-04-30,Unable to update KYC documents through the online portal,KYC,North-East,Pending
+C00233,2026-04-30,Account got frozen due to pending KYC re-verification,KYC,South,Resolved
+C00234,2026-04-30,My KYC verification was rejected without explanation,KYC,South,Escalated
+C00235,2026-04-30,Loan EMI was deducted twice in the same month,Loan,West,Resolved
+C00236,2026-04-30,There has been a long delay in loan disbursement,Loan,North-East,Escalated
+C00237,2026-04-30,Online banking dashboard shows an incorrect balance,Internet,East,Closed
+C00238,2026-04-30,Online banking dashboard shows an incorrect balance,Internet,North,Resolved
+C00239,2026-04-30,Online banking dashboard shows an incorrect balance,Internet,North-East,Escalated
+C00240,2026-04-30,No response from the bank after multiple follow ups,Customer,North,Resolved
+C00241,2026-04-30,Branch staff was rude and unhelpful during my visit,Customer,North-East,Resolved
+C00242,2026-04-30,No response from the bank after multiple follow ups,Customer,Central,Resolved
+C00243,2026-05-01,UPI PIN authentication keeps failing during payment,UPI,Central,Closed
+C00244,2026-05-01,Money deducted but UPI transfer never reached the receiver,UPI,South,Closed
+C00245,2026-05-01,Fund transfer has been stuck in processing for two days,Failed,North,Closed
+C00246,2026-05-01,ATM transaction failed and cash was not dispensed,Failed,West,Escalated
+C00247,2026-05-01,ATM transaction failed and cash was not dispensed,Failed,North-East,Resolved
+C00248,2026-05-01,Card transaction got declined despite sufficient balance,Card,West,Closed
+C00249,2026-05-01,My card details were used without my permission,Fraud,Central,Resolved
+C00250,2026-05-01,My KYC verification was rejected without explanation,KYC,East,Escalated
+C00251,2026-05-01,Account got frozen due to pending KYC re-verification,KYC,North,Closed
+C00252,2026-05-01,Loan application was rejected without a valid reason,Loan,North-East,Closed
+C00253,2026-05-01,There has been a long delay in loan disbursement,Loan,North,Pending
+C00254,2026-05-01,Net banking session keeps timing out during transfer,Internet,Central,Closed
+C00255,2026-05-01,Online banking dashboard shows an incorrect balance,Internet,North,Pending
+C00256,2026-05-01,Net banking session keeps timing out during transfer,Internet,Central,Pending
+C00257,2026-05-01,Complaint has not been resolved even after weeks,Customer,North-East,Closed
+C00258,2026-05-01,Customer care executive is not responding to my complaint,Customer,North,Pending
+C00259,2026-05-02,"Unable to complete UPI payment, app keeps showing pending",UPI,East,Resolved
+C00260,2026-05-02,UPI PIN authentication keeps failing during payment,UPI,North,Pending
+C00261,2026-05-02,UPI transaction failed but amount was debited from my account,UPI,West,Resolved
+C00262,2026-05-02,"Unable to complete UPI payment, app keeps showing pending",UPI,West,Escalated
+C00263,2026-05-02,ATM transaction failed and cash was not dispensed,Failed,West,Closed
+C00264,2026-05-02,Fund transfer has been stuck in processing for two days,Failed,South,Closed
+C00265,2026-05-02,Online payment failed during checkout but money was deducted,Failed,West,Pending
+C00266,2026-05-02,Credit card is not working at the POS terminal,Card,North,Escalated
+C00267,2026-05-02,ATM machine swallowed my card during withdrawal,Card,East,Escalated
+C00268,2026-05-02,My debit card was blocked without any reason given,Card,East,Escalated
+C00269,2026-05-02,My card details were used without my permission,Fraud,South,Closed
+C00270,2026-05-02,My card details were used without my permission,Fraud,East,Escalated
+C00271,2026-05-02,Video KYC call kept failing during verification,KYC,West,Escalated
+C00272,2026-05-02,Unable to update KYC documents through the online portal,KYC,North-East,Pending
+C00273,2026-05-02,Video KYC call kept failing during verification,KYC,South,Closed
+C00274,2026-05-02,Online banking dashboard shows an incorrect balance,Internet,North-East,Closed
+C00275,2026-05-02,Online banking dashboard shows an incorrect balance,Internet,North-East,Pending
+C00276,2026-05-02,Customer care executive is not responding to my complaint,Customer,South,Escalated
+C00277,2026-05-02,Customer care executive is not responding to my complaint,Customer,West,Resolved
+C00278,2026-05-03,UPI PIN authentication keeps failing during payment,UPI,North,Pending
+C00279,2026-05-03,UPI PIN authentication keeps failing during payment,UPI,North-East,Pending
+C00280,2026-05-03,UPI transaction failed but amount was debited from my account,UPI,West,Escalated
+C00281,2026-05-03,Money deducted but UPI transfer never reached the receiver,UPI,Central,Closed
+C00282,2026-05-03,NEFT transfer failed and the amount was not refunded,Failed,East,Closed
+C00283,2026-05-03,ATM transaction failed and cash was not dispensed,Failed,North-East,Closed
+C00284,2026-05-03,NEFT transfer failed and the amount was not refunded,Failed,Central,Resolved
+C00285,2026-05-03,Card transaction got declined despite sufficient balance,Card,South,Resolved
+C00286,2026-05-03,An unauthorized transaction was made on my account,Fraud,North-East,Resolved
+C00287,2026-05-03,Unable to update KYC documents through the online portal,KYC,North-East,Escalated
+C00288,2026-05-03,My KYC verification was rejected without explanation,KYC,North,Escalated
+C00289,2026-05-03,Net banking session keeps timing out during transfer,Internet,East,Closed
+C00290,2026-05-03,Internet banking portal is not loading on any browser,Internet,South,Closed
+C00291,2026-05-03,Branch staff was rude and unhelpful during my visit,Customer,South,Pending
+C00292,2026-05-03,Customer care executive is not responding to my complaint,Customer,Central,Closed
+C00293,2026-05-03,Branch staff was rude and unhelpful during my visit,Customer,West,Pending
+C00294,2026-05-04,UPI PIN authentication keeps failing during payment,UPI,North-East,Escalated
+C00295,2026-05-04,UPI PIN authentication keeps failing during payment,UPI,East,Resolved
+C00296,2026-05-04,ATM transaction failed and cash was not dispensed,Failed,North-East,Pending
+C00297,2026-05-04,NEFT transfer failed and the amount was not refunded,Failed,West,Escalated
+C00298,2026-05-04,Card transaction got declined despite sufficient balance,Card,North-East,Closed
+C00299,2026-05-04,Card transaction got declined despite sufficient balance,Card,West,Escalated
+C00300,2026-05-04,Credit card is not working at the POS terminal,Card,West,Closed
+C00301,2026-05-04,Video KYC call kept failing during verification,KYC,Central,Escalated
+C00302,2026-05-04,Loan EMI was deducted twice in the same month,Loan,North-East,Escalated
+C00303,2026-05-04,Loan application was rejected without a valid reason,Loan,North-East,Closed
+C00304,2026-05-04,Unable to login to net banking since yesterday,Internet,Central,Resolved
+C00305,2026-05-04,Online banking dashboard shows an incorrect balance,Internet,East,Pending
+C00306,2026-05-04,No response from the bank after multiple follow ups,Customer,South,Pending
+C00307,2026-05-04,No response from the bank after multiple follow ups,Customer,North-East,Pending
+C00308,2026-05-04,Customer care executive is not responding to my complaint,Customer,North-East,Resolved
+C00309,2026-05-05,UPI PIN authentication keeps failing during payment,UPI,North,Escalated
+C00310,2026-05-05,"Unable to complete UPI payment, app keeps showing pending",UPI,North,Escalated
+C00311,2026-05-05,Money deducted but UPI transfer never reached the receiver,UPI,North-East,Closed
+C00312,2026-05-05,Online payment failed during checkout but money was deducted,Failed,South,Escalated
+C00313,2026-05-05,Card transaction got declined despite sufficient balance,Card,South,Escalated
+C00314,2026-05-05,ATM machine swallowed my card during withdrawal,Card,East,Escalated
+C00315,2026-05-05,My debit card was blocked without any reason given,Card,West,Resolved
+C00316,2026-05-05,Video KYC call kept failing during verification,KYC,Central,Escalated
+C00317,2026-05-05,Unable to login to net banking since yesterday,Internet,East,Resolved
+C00318,2026-05-05,Online banking dashboard shows an incorrect balance,Internet,East,Escalated
+C00319,2026-05-05,Complaint has not been resolved even after weeks,Customer,North-East,Escalated
+C00320,2026-05-05,Customer care executive is not responding to my complaint,Customer,North-East,Pending
+C00321,2026-05-05,Complaint has not been resolved even after weeks,Customer,North,Escalated
+C00322,2026-05-06,"Unable to complete UPI payment, app keeps showing pending",UPI,North-East,Resolved
+C00323,2026-05-06,UPI PIN authentication keeps failing during payment,UPI,North-East,Escalated
+C00324,2026-05-06,UPI PIN authentication keeps failing during payment,UPI,North,Pending
+C00325,2026-05-06,UPI transaction failed but amount was debited from my account,UPI,North,Escalated
+C00326,2026-05-06,NEFT transfer failed and the amount was not refunded,Failed,North,Pending
+C00327,2026-05-06,Online payment failed during checkout but money was deducted,Failed,West,Closed
+C00328,2026-05-06,ATM machine swallowed my card during withdrawal,Card,Central,Pending
+C00329,2026-05-06,ATM machine swallowed my card during withdrawal,Card,North-East,Resolved
+C00330,2026-05-06,My card details were used without my permission,Fraud,East,Resolved
+C00331,2026-05-06,Account got frozen due to pending KYC re-verification,KYC,South,Closed
+C00332,2026-05-06,Video KYC call kept failing during verification,KYC,South,Escalated
+C00333,2026-05-06,My KYC verification was rejected without explanation,KYC,North-East,Escalated
+C00334,2026-05-06,Loan EMI was deducted twice in the same month,Loan,North,Closed
+C00335,2026-05-06,Loan EMI was deducted twice in the same month,Loan,South,Resolved
+C00336,2026-05-06,Unable to login to net banking since yesterday,Internet,North-East,Pending
+C00337,2026-05-06,Unable to login to net banking since yesterday,Internet,North,Escalated
+C00338,2026-05-06,Branch staff was rude and unhelpful during my visit,Customer,Central,Pending
+C00339,2026-05-07,"Unable to complete UPI payment, app keeps showing pending",UPI,Central,Pending
+C00340,2026-05-07,"Unable to complete UPI payment, app keeps showing pending",UPI,East,Pending
+C00341,2026-05-07,NEFT transfer failed and the amount was not refunded,Failed,East,Pending
+C00342,2026-05-07,Online payment failed during checkout but money was deducted,Failed,Central,Escalated
+C00343,2026-05-07,Online payment failed during checkout but money was deducted,Failed,North,Resolved
+C00344,2026-05-07,My debit card was blocked without any reason given,Card,East,Pending
+C00345,2026-05-07,Fraudulent withdrawal happened from my savings account,Fraud,North,Pending
+C00346,2026-05-07,Fraudulent withdrawal happened from my savings account,Fraud,North,Pending
+C00347,2026-05-07,Video KYC call kept failing during verification,KYC,Central,Resolved
+C00348,2026-05-07,My KYC verification was rejected without explanation,KYC,West,Closed
+C00349,2026-05-07,Account got frozen due to pending KYC re-verification,KYC,Central,Resolved
+C00350,2026-05-07,Bank is charging a very high interest rate on my loan,Loan,Central,Resolved
+C00351,2026-05-07,Net banking session keeps timing out during transfer,Internet,West,Resolved
+C00352,2026-05-07,Unable to login to net banking since yesterday,Internet,West,Closed
+C00353,2026-05-07,Online banking dashboard shows an incorrect balance,Internet,North-East,Resolved
+C00354,2026-05-07,Complaint has not been resolved even after weeks,Customer,North,Resolved
+C00355,2026-05-07,No response from the bank after multiple follow ups,Customer,Central,Pending
+C00356,2026-05-08,"Unable to complete UPI payment, app keeps showing pending",UPI,East,Escalated
+C00357,2026-05-08,UPI PIN authentication keeps failing during payment,UPI,Central,Escalated
+C00358,2026-05-08,Fund transfer has been stuck in processing for two days,Failed,North,Resolved
+C00359,2026-05-08,Online payment failed during checkout but money was deducted,Failed,West,Closed
+C00360,2026-05-08,ATM machine swallowed my card during withdrawal,Card,East,Closed
+C00361,2026-05-08,My card details were used without my permission,Fraud,North-East,Resolved
+C00362,2026-05-08,Video KYC call kept failing during verification,KYC,East,Escalated
+C00363,2026-05-08,Account got frozen due to pending KYC re-verification,KYC,South,Closed
+C00364,2026-05-08,Unable to login to net banking since yesterday,Internet,North,Closed
+C00365,2026-05-08,No response from the bank after multiple follow ups,Customer,South,Resolved
+C00366,2026-05-09,Money deducted but UPI transfer never reached the receiver,UPI,North-East,Resolved
+C00367,2026-05-09,UPI PIN authentication keeps failing during payment,UPI,East,Closed
+C00368,2026-05-09,UPI transaction failed but amount was debited from my account,UPI,East,Escalated
+C00369,2026-05-09,Money deducted but UPI transfer never reached the receiver,UPI,North,Pending
+C00370,2026-05-09,Fund transfer has been stuck in processing for two days,Failed,South,Resolved
+C00371,2026-05-09,Card transaction got declined despite sufficient balance,Card,North,Escalated
+C00372,2026-05-09,Credit card is not working at the POS terminal,Card,West,Resolved
+C00373,2026-05-09,Fraudulent withdrawal happened from my savings account,Fraud,North,Pending
+C00374,2026-05-09,Fraudulent withdrawal happened from my savings account,Fraud,North-East,Escalated
+C00375,2026-05-09,Account got frozen due to pending KYC re-verification,KYC,North,Pending
+C00376,2026-05-09,Unable to update KYC documents through the online portal,KYC,Central,Closed
+C00377,2026-05-09,Unable to login to net banking since yesterday,Internet,North,Pending
+C00378,2026-05-09,Complaint has not been resolved even after weeks,Customer,West,Escalated
+C00379,2026-05-09,Branch staff was rude and unhelpful during my visit,Customer,East,Escalated
+C00380,2026-05-10,Money deducted but UPI transfer never reached the receiver,UPI,Central,Resolved
+C00381,2026-05-10,UPI transaction failed but amount was debited from my account,UPI,South,Pending
+C00382,2026-05-10,UPI transaction failed but amount was debited from my account,UPI,North-East,Resolved
+C00383,2026-05-10,Money deducted but UPI transfer never reached the receiver,UPI,West,Closed
+C00384,2026-05-10,Fund transfer has been stuck in processing for two days,Failed,West,Escalated
+C00385,2026-05-10,Online payment failed during checkout but money was deducted,Failed,Central,Resolved
+C00386,2026-05-10,ATM machine swallowed my card during withdrawal,Card,North,Escalated
+C00387,2026-05-10,ATM machine swallowed my card during withdrawal,Card,Central,Escalated
+C00388,2026-05-10,Video KYC call kept failing during verification,KYC,Central,Resolved
+C00389,2026-05-10,Net banking session keeps timing out during transfer,Internet,South,Pending
+C00390,2026-05-10,No response from the bank after multiple follow ups,Customer,East,Resolved
+C00391,2026-05-10,Customer care executive is not responding to my complaint,Customer,West,Closed
+C00392,2026-05-11,"Unable to complete UPI payment, app keeps showing pending",UPI,West,Pending
+C00393,2026-05-11,Money deducted but UPI transfer never reached the receiver,UPI,North,Closed
+C00394,2026-05-11,NEFT transfer failed and the amount was not refunded,Failed,West,Resolved
+C00395,2026-05-11,Fund transfer has been stuck in processing for two days,Failed,North,Escalated
+C00396,2026-05-11,Fund transfer has been stuck in processing for two days,Failed,Central,Closed
+C00397,2026-05-11,ATM machine swallowed my card during withdrawal,Card,East,Resolved
+C00398,2026-05-11,ATM machine swallowed my card during withdrawal,Card,North,Escalated
+C00399,2026-05-11,Credit card is not working at the POS terminal,Card,Central,Closed
+C00400,2026-05-11,Fraudulent withdrawal happened from my savings account,Fraud,North,Closed
+C00401,2026-05-11,An unauthorized transaction was made on my account,Fraud,South,Closed
+C00402,2026-05-11,Video KYC call kept failing during verification,KYC,Central,Resolved
+C00403,2026-05-11,Video KYC call kept failing during verification,KYC,East,Escalated
+C00404,2026-05-11,Unable to update KYC documents through the online portal,KYC,East,Pending
+C00405,2026-05-11,Unable to login to net banking since yesterday,Internet,Central,Pending
+C00406,2026-05-11,Net banking session keeps timing out during transfer,Internet,East,Pending
+C00407,2026-05-11,Internet banking portal is not loading on any browser,Internet,North,Pending
+C00408,2026-05-11,Branch staff was rude and unhelpful during my visit,Customer,South,Pending
+C00409,2026-05-11,Customer care executive is not responding to my complaint,Customer,South,Closed
+C00410,2026-05-12,UPI PIN authentication keeps failing during payment,UPI,North-East,Escalated
+C00411,2026-05-12,Money deducted but UPI transfer never reached the receiver,UPI,South,Closed
+C00412,2026-05-12,UPI transaction failed but amount was debited from my account,UPI,West,Closed
+C00413,2026-05-12,ATM transaction failed and cash was not dispensed,Failed,East,Resolved
+C00414,2026-05-12,ATM transaction failed and cash was not dispensed,Failed,Central,Resolved
+C00415,2026-05-12,ATM transaction failed and cash was not dispensed,Failed,West,Closed
+C00416,2026-05-12,My debit card was blocked without any reason given,Card,East,Escalated
+C00417,2026-05-12,My KYC verification was rejected without explanation,KYC,Central,Closed
+C00418,2026-05-12,Video KYC call kept failing during verification,KYC,Central,Resolved
+C00419,2026-05-12,Video KYC call kept failing during verification,KYC,Central,Pending
+C00420,2026-05-12,There has been a long delay in loan disbursement,Loan,Central,Pending
+C00421,2026-05-12,Online banking dashboard shows an incorrect balance,Internet,North,Escalated
+C00422,2026-05-12,Customer care executive is not responding to my complaint,Customer,Central,Pending
+C00423,2026-05-12,Customer care executive is not responding to my complaint,Customer,South,Closed
+C00424,2026-05-12,Complaint has not been resolved even after weeks,Customer,Central,Pending
+C00425,2026-05-13,Money deducted but UPI transfer never reached the receiver,UPI,East,Closed
+C00426,2026-05-13,UPI PIN authentication keeps failing during payment,UPI,East,Resolved
+C00427,2026-05-13,Money deducted but UPI transfer never reached the receiver,UPI,North,Escalated
+C00428,2026-05-13,Fund transfer has been stuck in processing for two days,Failed,East,Escalated
+C00429,2026-05-13,Credit card is not working at the POS terminal,Card,East,Resolved
+C00430,2026-05-13,Credit card is not working at the POS terminal,Card,East,Escalated
+C00431,2026-05-13,ATM machine swallowed my card during withdrawal,Card,South,Resolved
+C00432,2026-05-13,My card details were used without my permission,Fraud,North-East,Escalated
+C00433,2026-05-13,My KYC verification was rejected without explanation,KYC,North-East,Closed
+C00434,2026-05-13,Loan EMI was deducted twice in the same month,Loan,North,Escalated
+C00435,2026-05-13,Loan EMI was deducted twice in the same month,Loan,South,Pending
+C00436,2026-05-13,Online banking dashboard shows an incorrect balance,Internet,South,Pending
+C00437,2026-05-13,Internet banking portal is not loading on any browser,Internet,South,Resolved
+C00438,2026-05-13,Customer care executive is not responding to my complaint,Customer,Central,Resolved
+C00439,2026-05-13,No response from the bank after multiple follow ups,Customer,Central,Pending
+C00440,2026-05-14,UPI PIN authentication keeps failing during payment,UPI,South,Pending
+C00441,2026-05-14,"Unable to complete UPI payment, app keeps showing pending",UPI,North-East,Pending
+C00442,2026-05-14,UPI PIN authentication keeps failing during payment,UPI,North,Closed
+C00443,2026-05-14,Money deducted but UPI transfer never reached the receiver,UPI,North-East,Pending
+C00444,2026-05-14,ATM transaction failed and cash was not dispensed,Failed,North-East,Closed
+C00445,2026-05-14,Online payment failed during checkout but money was deducted,Failed,Central,Pending
+C00446,2026-05-14,ATM machine swallowed my card during withdrawal,Card,South,Escalated
+C00447,2026-05-14,ATM machine swallowed my card during withdrawal,Card,West,Escalated
+C00448,2026-05-14,My card details were used without my permission,Fraud,South,Pending
+C00449,2026-05-14,Unable to update KYC documents through the online portal,KYC,East,Resolved
+C00450,2026-05-14,Video KYC call kept failing during verification,KYC,East,Resolved
+C00451,2026-05-14,My KYC verification was rejected without explanation,KYC,East,Resolved
+C00452,2026-05-14,Online banking dashboard shows an incorrect balance,Internet,Central,Pending
+C00453,2026-05-14,Online banking dashboard shows an incorrect balance,Internet,North,Pending
+C00454,2026-05-14,No response from the bank after multiple follow ups,Customer,North,Closed
+C00455,2026-05-14,Customer care executive is not responding to my complaint,Customer,West,Escalated
+C00456,2026-05-15,UPI PIN authentication keeps failing during payment,UPI,North,Escalated
+C00457,2026-05-15,"Unable to complete UPI payment, app keeps showing pending",UPI,North,Escalated
+C00458,2026-05-15,ATM transaction failed and cash was not dispensed,Failed,South,Pending
+C00459,2026-05-15,Card transaction got declined despite sufficient balance,Card,West,Pending
+C00460,2026-05-15,My card details were used without my permission,Fraud,West,Resolved
+C00461,2026-05-15,An unauthorized transaction was made on my account,Fraud,North,Escalated
+C00462,2026-05-15,Unable to update KYC documents through the online portal,KYC,Central,Closed
+C00463,2026-05-15,Internet banking portal is not loading on any browser,Internet,East,Resolved
+C00464,2026-05-15,Unable to login to net banking since yesterday,Internet,South,Closed
+C00465,2026-05-15,Complaint has not been resolved even after weeks,Customer,North,Resolved
+C00466,2026-05-15,Complaint has not been resolved even after weeks,Customer,Central,Resolved
+C00467,2026-05-15,Branch staff was rude and unhelpful during my visit,Customer,North-East,Pending
+C00468,2026-05-16,UPI PIN authentication keeps failing during payment,UPI,North,Escalated
+C00469,2026-05-16,"Unable to complete UPI payment, app keeps showing pending",UPI,Central,Closed
+C00470,2026-05-16,"Unable to complete UPI payment, app keeps showing pending",UPI,North-East,Resolved
+C00471,2026-05-16,ATM transaction failed and cash was not dispensed,Failed,North,Resolved
+C00472,2026-05-16,Fund transfer has been stuck in processing for two days,Failed,West,Resolved
+C00473,2026-05-16,Fund transfer has been stuck in processing for two days,Failed,East,Escalated
+C00474,2026-05-16,My debit card was blocked without any reason given,Card,East,Resolved
+C00475,2026-05-16,Card transaction got declined despite sufficient balance,Card,South,Resolved
+C00476,2026-05-16,Card transaction got declined despite sufficient balance,Card,South,Resolved
+C00477,2026-05-16,Fraudulent withdrawal happened from my savings account,Fraud,North-East,Pending
+C00478,2026-05-16,Video KYC call kept failing during verification,KYC,North-East,Closed
+C00479,2026-05-16,Unable to update KYC documents through the online portal,KYC,South,Resolved
+C00480,2026-05-16,Video KYC call kept failing during verification,KYC,North,Escalated
+C00481,2026-05-16,Internet banking portal is not loading on any browser,Internet,North,Escalated
+C00482,2026-05-16,Complaint has not been resolved even after weeks,Customer,Central,Closed
+C00483,2026-05-16,No response from the bank after multiple follow ups,Customer,North,Pending
+C00484,2026-05-17,Money deducted but UPI transfer never reached the receiver,UPI,North,Escalated
+C00485,2026-05-17,Money deducted but UPI transfer never reached the receiver,UPI,North,Escalated
+C00486,2026-05-17,UPI PIN authentication keeps failing during payment,UPI,West,Closed
+C00487,2026-05-17,ATM transaction failed and cash was not dispensed,Failed,South,Closed
+C00488,2026-05-17,Fund transfer has been stuck in processing for two days,Failed,East,Escalated
+C00489,2026-05-17,ATM machine swallowed my card during withdrawal,Card,North,Closed
+C00490,2026-05-17,I received a phishing call asking for OTP and lost money,Fraud,Central,Escalated
+C00491,2026-05-17,Fraudulent withdrawal happened from my savings account,Fraud,North,Resolved
+C00492,2026-05-17,Account got frozen due to pending KYC re-verification,KYC,East,Closed
+C00493,2026-05-17,Video KYC call kept failing during verification,KYC,South,Closed
+C00494,2026-05-17,There has been a long delay in loan disbursement,Loan,North,Escalated
+C00495,2026-05-17,Online banking dashboard shows an incorrect balance,Internet,East,Resolved
+C00496,2026-05-17,Unable to login to net banking since yesterday,Internet,North-East,Closed
+C00497,2026-05-17,Net banking session keeps timing out during transfer,Internet,Central,Pending
+C00498,2026-05-17,Branch staff was rude and unhelpful during my visit,Customer,Central,Closed
+C00499,2026-05-18,"Unable to complete UPI payment, app keeps showing pending",UPI,North,Pending
+C00500,2026-05-18,Money deducted but UPI transfer never reached the receiver,UPI,East,Closed
+C00501,2026-05-18,NEFT transfer failed and the amount was not refunded,Failed,Central,Pending
+C00502,2026-05-18,Fund transfer has been stuck in processing for two days,Failed,East,Escalated
+C00503,2026-05-18,Fund transfer has been stuck in processing for two days,Failed,North,Pending
+C00504,2026-05-18,Card transaction got declined despite sufficient balance,Card,West,Escalated
+C00505,2026-05-18,Card transaction got declined despite sufficient balance,Card,South,Resolved
+C00506,2026-05-18,My debit card was blocked without any reason given,Card,North-East,Pending
+C00507,2026-05-18,My card details were used without my permission,Fraud,Central,Resolved
+C00508,2026-05-18,Account got frozen due to pending KYC re-verification,KYC,North-East,Closed
+C00509,2026-05-18,Unable to update KYC documents through the online portal,KYC,Central,Escalated
+C00510,2026-05-18,There has been a long delay in loan disbursement,Loan,South,Resolved
+C00511,2026-05-18,Bank is charging a very high interest rate on my loan,Loan,North,Closed
+C00512,2026-05-18,Online banking dashboard shows an incorrect balance,Internet,North,Escalated
+C00513,2026-05-18,No response from the bank after multiple follow ups,Customer,North-East,Resolved
+C00514,2026-05-18,No response from the bank after multiple follow ups,Customer,East,Pending
+C00515,2026-05-18,Branch staff was rude and unhelpful during my visit,Customer,East,Pending
+C00516,2026-05-19,"Unable to complete UPI payment, app keeps showing pending",UPI,South,Pending
+C00517,2026-05-19,UPI PIN authentication keeps failing during payment,UPI,North,Escalated
+C00518,2026-05-19,ATM transaction failed and cash was not dispensed,Failed,West,Pending
+C00519,2026-05-19,NEFT transfer failed and the amount was not refunded,Failed,North,Escalated
+C00520,2026-05-19,Fund transfer has been stuck in processing for two days,Failed,North-East,Closed
+C00521,2026-05-19,ATM machine swallowed my card during withdrawal,Card,West,Resolved
+C00522,2026-05-19,Credit card is not working at the POS terminal,Card,East,Resolved
+C00523,2026-05-19,ATM machine swallowed my card during withdrawal,Card,West,Escalated
+C00524,2026-05-19,Unable to update KYC documents through the online portal,KYC,South,Closed
+C00525,2026-05-19,My KYC verification was rejected without explanation,KYC,North,Pending
+C00526,2026-05-19,Account got frozen due to pending KYC re-verification,KYC,South,Pending
+C00527,2026-05-19,Bank is charging a very high interest rate on my loan,Loan,East,Escalated
+C00528,2026-05-19,Net banking session keeps timing out during transfer,Internet,South,Escalated
+C00529,2026-05-19,No response from the bank after multiple follow ups,Customer,Central,Resolved
+C00530,2026-05-20,"Unable to complete UPI payment, app keeps showing pending",UPI,Central,Pending
+C00531,2026-05-20,"Unable to complete UPI payment, app keeps showing pending",UPI,North-East,Escalated
+C00532,2026-05-20,UPI transaction failed but amount was debited from my account,UPI,North,Resolved
+C00533,2026-05-20,UPI transaction failed but amount was debited from my account,UPI,North-East,Escalated
+C00534,2026-05-20,Online payment failed during checkout but money was deducted,Failed,Central,Closed
+C00535,2026-05-20,NEFT transfer failed and the amount was not refunded,Failed,West,Escalated
+C00536,2026-05-20,ATM transaction failed and cash was not dispensed,Failed,West,Pending
+C00537,2026-05-20,ATM machine swallowed my card during withdrawal,Card,East,Closed
+C00538,2026-05-20,My debit card was blocked without any reason given,Card,North-East,Resolved
+C00539,2026-05-20,Credit card is not working at the POS terminal,Card,West,Closed
+C00540,2026-05-20,My card details were used without my permission,Fraud,South,Escalated
+C00541,2026-05-20,Unable to update KYC documents through the online portal,KYC,East,Escalated
+C00542,2026-05-20,Account got frozen due to pending KYC re-verification,KYC,West,Pending
+C00543,2026-05-20,Account got frozen due to pending KYC re-verification,KYC,Central,Resolved
+C00544,2026-05-20,Bank is charging a very high interest rate on my loan,Loan,West,Resolved
+C00545,2026-05-20,Online banking dashboard shows an incorrect balance,Internet,South,Pending
+C00546,2026-05-20,Unable to login to net banking since yesterday,Internet,North,Escalated
+C00547,2026-05-20,Complaint has not been resolved even after weeks,Customer,South,Pending
+C00548,2026-05-20,No response from the bank after multiple follow ups,Customer,Central,Escalated
+C00549,2026-05-21,"Unable to complete UPI payment, app keeps showing pending",UPI,West,Closed
+C00550,2026-05-21,UPI PIN authentication keeps failing during payment,UPI,East,Closed
+C00551,2026-05-21,NEFT transfer failed and the amount was not refunded,Failed,West,Closed
+C00552,2026-05-21,Credit card is not working at the POS terminal,Card,Central,Escalated
+C00553,2026-05-21,Account got frozen due to pending KYC re-verification,KYC,West,Closed
+C00554,2026-05-21,Loan application was rejected without a valid reason,Loan,North,Closed
+C00555,2026-05-21,Net banking session keeps timing out during transfer,Internet,North-East,Escalated
+C00556,2026-05-21,No response from the bank after multiple follow ups,Customer,North,Closed
+C00557,2026-05-21,Customer care executive is not responding to my complaint,Customer,Central,Pending
+C00558,2026-05-22,Money deducted but UPI transfer never reached the receiver,UPI,North,Closed
+C00559,2026-05-22,UPI PIN authentication keeps failing during payment,UPI,Central,Escalated
+C00560,2026-05-22,UPI transaction failed but amount was debited from my account,UPI,South,Resolved
+C00561,2026-05-22,ATM transaction failed and cash was not dispensed,Failed,East,Escalated
+C00562,2026-05-22,Online payment failed during checkout but money was deducted,Failed,South,Closed
+C00563,2026-05-22,My debit card was blocked without any reason given,Card,North,Resolved
+C00564,2026-05-22,Credit card is not working at the POS terminal,Card,North-East,Escalated
+C00565,2026-05-22,ATM machine swallowed my card during withdrawal,Card,Central,Closed
+C00566,2026-05-22,Unable to update KYC documents through the online portal,KYC,East,Escalated
+C00567,2026-05-22,Unable to update KYC documents through the online portal,KYC,West,Escalated
+C00568,2026-05-22,Account got frozen due to pending KYC re-verification,KYC,Central,Closed
+C00569,2026-05-22,Loan EMI was deducted twice in the same month,Loan,West,Resolved
+C00570,2026-05-22,Loan EMI was deducted twice in the same month,Loan,East,Resolved
+C00571,2026-05-22,Net banking session keeps timing out during transfer,Internet,North-East,Resolved
+C00572,2026-05-22,Online banking dashboard shows an incorrect balance,Internet,East,Pending
+C00573,2026-05-22,Customer care executive is not responding to my complaint,Customer,Central,Closed
+C00574,2026-05-22,Branch staff was rude and unhelpful during my visit,Customer,Central,Closed
+C00575,2026-05-22,Branch staff was rude and unhelpful during my visit,Customer,North-East,Pending
+C00576,2026-05-23,UPI transaction failed but amount was debited from my account,UPI,South,Resolved
+C00577,2026-05-23,UPI PIN authentication keeps failing during payment,UPI,East,Closed
+C00578,2026-05-23,Fund transfer has been stuck in processing for two days,Failed,North-East,Pending
+C00579,2026-05-23,ATM machine swallowed my card during withdrawal,Card,North-East,Resolved
+C00580,2026-05-23,Credit card is not working at the POS terminal,Card,Central,Pending
+C00581,2026-05-23,Fraudulent withdrawal happened from my savings account,Fraud,North-East,Closed
+C00582,2026-05-23,My card details were used without my permission,Fraud,East,Pending
+C00583,2026-05-23,Account got frozen due to pending KYC re-verification,KYC,Central,Escalated
+C00584,2026-05-23,Account got frozen due to pending KYC re-verification,KYC,Central,Closed
+C00585,2026-05-23,Net banking session keeps timing out during transfer,Internet,Central,Escalated
+C00586,2026-05-23,No response from the bank after multiple follow ups,Customer,East,Pending
+C00587,2026-05-24,UPI PIN authentication keeps failing during payment,UPI,East,Closed
+C00588,2026-05-24,Money deducted but UPI transfer never reached the receiver,UPI,Central,Escalated
+C00589,2026-05-24,Money deducted but UPI transfer never reached the receiver,UPI,North,Closed
+C00590,2026-05-24,UPI PIN authentication keeps failing during payment,UPI,East,Pending
+C00591,2026-05-24,NEFT transfer failed and the amount was not refunded,Failed,East,Resolved
+C00592,2026-05-24,ATM transaction failed and cash was not dispensed,Failed,West,Escalated
+C00593,2026-05-24,ATM machine swallowed my card during withdrawal,Card,South,Pending
+C00594,2026-05-24,Card transaction got declined despite sufficient balance,Card,Central,Escalated
+C00595,2026-05-24,Credit card is not working at the POS terminal,Card,North,Pending
+C00596,2026-05-24,Unable to update KYC documents through the online portal,KYC,North-East,Pending
+C00597,2026-05-24,Online banking dashboard shows an incorrect balance,Internet,East,Closed
+C00598,2026-05-24,Branch staff was rude and unhelpful during my visit,Customer,North,Pending
+C00599,2026-05-25,UPI PIN authentication keeps failing during payment,UPI,West,Pending
+C00600,2026-05-25,Money deducted but UPI transfer never reached the receiver,UPI,East,Escalated
+C00601,2026-05-25,UPI transaction failed but amount was debited from my account,UPI,North,Pending
+C00602,2026-05-25,NEFT transfer failed and the amount was not refunded,Failed,South,Closed
+C00603,2026-05-25,Online payment failed during checkout but money was deducted,Failed,North,Closed
+C00604,2026-05-25,Fund transfer has been stuck in processing for two days,Failed,South,Escalated
+C00605,2026-05-25,My debit card was blocked without any reason given,Card,East,Resolved
+C00606,2026-05-25,Fraudulent withdrawal happened from my savings account,Fraud,West,Closed
+C00607,2026-05-25,Video KYC call kept failing during verification,KYC,East,Pending
+C00608,2026-05-25,Internet banking portal is not loading on any browser,Internet,North-East,Closed
+C00609,2026-05-25,Net banking session keeps timing out during transfer,Internet,North-East,Pending
+C00610,2026-05-25,No response from the bank after multiple follow ups,Customer,East,Pending
+C00611,2026-05-26,UPI PIN authentication keeps failing during payment,UPI,West,Escalated
+C00612,2026-05-26,UPI transaction failed but amount was debited from my account,UPI,West,Resolved
+C00613,2026-05-26,Online payment failed during checkout but money was deducted,Failed,West,Escalated
+C00614,2026-05-26,My debit card was blocked without any reason given,Card,East,Closed
+C00615,2026-05-26,Account got frozen due to pending KYC re-verification,KYC,East,Escalated
+C00616,2026-05-26,My KYC verification was rejected without explanation,KYC,East,Escalated
+C00617,2026-05-26,Bank is charging a very high interest rate on my loan,Loan,North,Resolved
+C00618,2026-05-26,There has been a long delay in loan disbursement,Loan,East,Pending
+C00619,2026-05-26,Net banking session keeps timing out during transfer,Internet,North-East,Resolved
+C00620,2026-05-26,Net banking session keeps timing out during transfer,Internet,East,Pending
+C00621,2026-05-26,Branch staff was rude and unhelpful during my visit,Customer,West,Pending
+C00622,2026-05-27,Money deducted but UPI transfer never reached the receiver,UPI,West,Closed
+C00623,2026-05-27,"Unable to complete UPI payment, app keeps showing pending",UPI,South,Resolved
+C00624,2026-05-27,UPI PIN authentication keeps failing during payment,UPI,Central,Escalated
+C00625,2026-05-27,NEFT transfer failed and the amount was not refunded,Failed,North,Pending
+C00626,2026-05-27,Credit card is not working at the POS terminal,Card,South,Escalated
+C00627,2026-05-27,ATM machine swallowed my card during withdrawal,Card,North,Pending
+C00628,2026-05-27,ATM machine swallowed my card during withdrawal,Card,North,Closed
+C00629,2026-05-27,Unable to update KYC documents through the online portal,KYC,Central,Closed
+C00630,2026-05-27,Video KYC call kept failing during verification,KYC,Central,Resolved
+C00631,2026-05-27,There has been a long delay in loan disbursement,Loan,North-East,Escalated
+C00632,2026-05-27,Loan application was rejected without a valid reason,Loan,West,Escalated
+C00633,2026-05-27,Internet banking portal is not loading on any browser,Internet,Central,Resolved
+C00634,2026-05-27,Complaint has not been resolved even after weeks,Customer,East,Resolved
+C00635,2026-05-28,UPI transaction failed but amount was debited from my account,UPI,North,Closed
+C00636,2026-05-28,UPI transaction failed but amount was debited from my account,UPI,East,Closed
+C00637,2026-05-28,"Unable to complete UPI payment, app keeps showing pending",UPI,South,Closed
+C00638,2026-05-28,Money deducted but UPI transfer never reached the receiver,UPI,West,Closed
+C00639,2026-05-28,Fund transfer has been stuck in processing for two days,Failed,North,Pending
+C00640,2026-05-28,ATM transaction failed and cash was not dispensed,Failed,North,Pending
+C00641,2026-05-28,ATM machine swallowed my card during withdrawal,Card,Central,Pending
+C00642,2026-05-28,Credit card is not working at the POS terminal,Card,North,Resolved
+C00643,2026-05-28,Card transaction got declined despite sufficient balance,Card,West,Closed
+C00644,2026-05-28,My card details were used without my permission,Fraud,South,Pending
+C00645,2026-05-28,My card details were used without my permission,Fraud,East,Pending
+C00646,2026-05-28,Unable to update KYC documents through the online portal,KYC,North-East,Resolved
+C00647,2026-05-28,My KYC verification was rejected without explanation,KYC,North-East,Closed
+C00648,2026-05-28,Loan application was rejected without a valid reason,Loan,South,Pending
+C00649,2026-05-28,Loan application was rejected without a valid reason,Loan,North,Resolved
+C00650,2026-05-28,Unable to login to net banking since yesterday,Internet,South,Resolved
+C00651,2026-05-28,Online banking dashboard shows an incorrect balance,Internet,West,Pending
+C00652,2026-05-28,Branch staff was rude and unhelpful during my visit,Customer,North,Pending
+C00653,2026-05-28,No response from the bank after multiple follow ups,Customer,South,Escalated
+C00654,2026-05-28,No response from the bank after multiple follow ups,Customer,South,Escalated
+C00655,2026-05-29,"Unable to complete UPI payment, app keeps showing pending",UPI,West,Escalated
+C00656,2026-05-29,Money deducted but UPI transfer never reached the receiver,UPI,North,Pending
+C00657,2026-05-29,Fund transfer has been stuck in processing for two days,Failed,Central,Closed
+C00658,2026-05-29,NEFT transfer failed and the amount was not refunded,Failed,East,Closed
+C00659,2026-05-29,ATM transaction failed and cash was not dispensed,Failed,North-East,Closed
+C00660,2026-05-29,Credit card is not working at the POS terminal,Card,East,Closed
+C00661,2026-05-29,Credit card is not working at the POS terminal,Card,Central,Closed
+C00662,2026-05-29,Account got frozen due to pending KYC re-verification,KYC,North-East,Pending
+C00663,2026-05-29,Loan application was rejected without a valid reason,Loan,Central,Closed
+C00664,2026-05-29,Internet banking portal is not loading on any browser,Internet,West,Pending
+C00665,2026-05-29,Net banking session keeps timing out during transfer,Internet,South,Escalated
+C00666,2026-05-29,Customer care executive is not responding to my complaint,Customer,West,Escalated
+C00667,2026-05-29,Customer care executive is not responding to my complaint,Customer,Central,Pending
+C00668,2026-05-29,Customer care executive is not responding to my complaint,Customer,East,Closed
+C00669,2026-05-30,UPI transaction failed but amount was debited from my account,UPI,North,Pending
+C00670,2026-05-30,"Unable to complete UPI payment, app keeps showing pending",UPI,West,Pending
+C00671,2026-05-30,Money deducted but UPI transfer never reached the receiver,UPI,East,Resolved
+C00672,2026-05-30,"Unable to complete UPI payment, app keeps showing pending",UPI,South,Resolved
+C00673,2026-05-30,Fund transfer has been stuck in processing for two days,Failed,South,Pending
+C00674,2026-05-30,Fund transfer has been stuck in processing for two days,Failed,South,Escalated
+C00675,2026-05-30,ATM transaction failed and cash was not dispensed,Failed,West,Closed
+C00676,2026-05-30,Card transaction got declined despite sufficient balance,Card,East,Escalated
+C00677,2026-05-30,Card transaction got declined despite sufficient balance,Card,Central,Closed
+C00678,2026-05-30,ATM machine swallowed my card during withdrawal,Card,North,Closed
+C00679,2026-05-30,I received a phishing call asking for OTP and lost money,Fraud,East,Escalated
+C00680,2026-05-30,My KYC verification was rejected without explanation,KYC,Central,Pending
+C00681,2026-05-30,Unable to update KYC documents through the online portal,KYC,North,Escalated
+C00682,2026-05-30,There has been a long delay in loan disbursement,Loan,East,Pending
+C00683,2026-05-30,Bank is charging a very high interest rate on my loan,Loan,East,Pending
+C00684,2026-05-30,Internet banking portal is not loading on any browser,Internet,West,Escalated
+C00685,2026-05-30,Net banking session keeps timing out during transfer,Internet,West,Closed
+C00686,2026-05-30,Branch staff was rude and unhelpful during my visit,Customer,North-East,Escalated
+C00687,2026-05-30,Branch staff was rude and unhelpful during my visit,Customer,South,Closed
+C00688,2026-05-31,UPI transaction failed but amount was debited from my account,UPI,Central,Resolved
+C00689,2026-05-31,UPI transaction failed but amount was debited from my account,UPI,North-East,Resolved
+C00690,2026-05-31,Fund transfer has been stuck in processing for two days,Failed,South,Pending
+C00691,2026-05-31,Credit card is not working at the POS terminal,Card,North,Pending
+C00692,2026-05-31,My card details were used without my permission,Fraud,East,Resolved
+C00693,2026-05-31,My card details were used without my permission,Fraud,North-East,Closed
+C00694,2026-05-31,My KYC verification was rejected without explanation,KYC,Central,Closed
+C00695,2026-05-31,Net banking session keeps timing out during transfer,Internet,Central,Escalated
+C00696,2026-05-31,Complaint has not been resolved even after weeks,Customer,South,Resolved
+C00697,2026-06-01,"Unable to complete UPI payment, app keeps showing pending",UPI,South,Pending
+C00698,2026-06-01,Money deducted but UPI transfer never reached the receiver,UPI,East,Escalated
+C00699,2026-06-01,NEFT transfer failed and the amount was not refunded,Failed,East,Closed
+C00700,2026-06-01,Fund transfer has been stuck in processing for two days,Failed,Central,Pending
+C00701,2026-06-01,Credit card is not working at the POS terminal,Card,East,Resolved
+C00702,2026-06-01,My debit card was blocked without any reason given,Card,North,Closed
+C00703,2026-06-01,ATM machine swallowed my card during withdrawal,Card,West,Closed
+C00704,2026-06-01,My KYC verification was rejected without explanation,KYC,North-East,Pending
+C00705,2026-06-01,My KYC verification was rejected without explanation,KYC,West,Closed
+C00706,2026-06-01,Account got frozen due to pending KYC re-verification,KYC,Central,Resolved
+C00707,2026-06-01,Loan application was rejected without a valid reason,Loan,South,Pending
+C00708,2026-06-01,There has been a long delay in loan disbursement,Loan,East,Resolved
+C00709,2026-06-01,Net banking session keeps timing out during transfer,Internet,Central,Resolved
+C00710,2026-06-01,No response from the bank after multiple follow ups,Customer,North,Pending
+C00711,2026-06-02,"Unable to complete UPI payment, app keeps showing pending",UPI,North-East,Closed
+C00712,2026-06-02,UPI transaction failed but amount was debited from my account,UPI,East,Pending
+C00713,2026-06-02,"Unable to complete UPI payment, app keeps showing pending",UPI,Central,Closed
+C00714,2026-06-02,Money deducted but UPI transfer never reached the receiver,UPI,West,Pending
+C00715,2026-06-02,NEFT transfer failed and the amount was not refunded,Failed,Central,Escalated
+C00716,2026-06-02,NEFT transfer failed and the amount was not refunded,Failed,North,Closed
+C00717,2026-06-02,Online payment failed during checkout but money was deducted,Failed,North,Escalated
+C00718,2026-06-02,ATM machine swallowed my card during withdrawal,Card,East,Resolved
+C00719,2026-06-02,Card transaction got declined despite sufficient balance,Card,West,Closed
+C00720,2026-06-02,Credit card is not working at the POS terminal,Card,East,Closed
+C00721,2026-06-02,I received a phishing call asking for OTP and lost money,Fraud,North-East,Closed
+C00722,2026-06-02,Account got frozen due to pending KYC re-verification,KYC,South,Resolved
+C00723,2026-06-02,Internet banking portal is not loading on any browser,Internet,West,Pending
+C00724,2026-06-02,Online banking dashboard shows an incorrect balance,Internet,East,Escalated
+C00725,2026-06-02,Customer care executive is not responding to my complaint,Customer,North,Escalated
+C00726,2026-06-03,Money deducted but UPI transfer never reached the receiver,UPI,East,Resolved
+C00727,2026-06-03,"Unable to complete UPI payment, app keeps showing pending",UPI,North,Pending
+C00728,2026-06-03,UPI PIN authentication keeps failing during payment,UPI,West,Closed
+C00729,2026-06-03,NEFT transfer failed and the amount was not refunded,Failed,North,Escalated
+C00730,2026-06-03,My debit card was blocked without any reason given,Card,Central,Escalated
+C00731,2026-06-03,ATM machine swallowed my card during withdrawal,Card,North,Escalated
+C00732,2026-06-03,ATM machine swallowed my card during withdrawal,Card,West,Resolved
+C00733,2026-06-03,I received a phishing call asking for OTP and lost money,Fraud,Central,Pending
+C00734,2026-06-03,My card details were used without my permission,Fraud,South,Pending
+C00735,2026-06-03,Account got frozen due to pending KYC re-verification,KYC,East,Closed
+C00736,2026-06-03,Unable to update KYC documents through the online portal,KYC,North,Pending
+C00737,2026-06-03,Loan EMI was deducted twice in the same month,Loan,West,Escalated
+C00738,2026-06-03,Unable to login to net banking since yesterday,Internet,East,Escalated
+C00739,2026-06-03,Internet banking portal is not loading on any browser,Internet,North-East,Closed
+C00740,2026-06-03,Branch staff was rude and unhelpful during my visit,Customer,West,Resolved
+C00741,2026-06-03,Branch staff was rude and unhelpful during my visit,Customer,East,Resolved
+C00742,2026-06-03,Complaint has not been resolved even after weeks,Customer,East,Closed
+C00743,2026-06-04,UPI PIN authentication keeps failing during payment,UPI,East,Closed
+C00744,2026-06-04,"Unable to complete UPI payment, app keeps showing pending",UPI,East,Escalated
+C00745,2026-06-04,"Unable to complete UPI payment, app keeps showing pending",UPI,West,Escalated
+C00746,2026-06-04,Fund transfer has been stuck in processing for two days,Failed,East,Escalated
+C00747,2026-06-04,ATM machine swallowed my card during withdrawal,Card,Central,Pending
+C00748,2026-06-04,Card transaction got declined despite sufficient balance,Card,West,Escalated
+C00749,2026-06-04,ATM machine swallowed my card during withdrawal,Card,East,Resolved
+C00750,2026-06-04,I received a phishing call asking for OTP and lost money,Fraud,Central,Pending
+C00751,2026-06-04,An unauthorized transaction was made on my account,Fraud,North-East,Closed
+C00752,2026-06-04,Unable to update KYC documents through the online portal,KYC,West,Escalated
+C00753,2026-06-04,My KYC verification was rejected without explanation,KYC,West,Closed
+C00754,2026-06-04,Unable to update KYC documents through the online portal,KYC,North-East,Escalated
+C00755,2026-06-04,Internet banking portal is not loading on any browser,Internet,North-East,Closed
+C00756,2026-06-04,Online banking dashboard shows an incorrect balance,Internet,North,Closed
+C00757,2026-06-04,Complaint has not been resolved even after weeks,Customer,Central,Closed
+C00758,2026-06-04,Complaint has not been resolved even after weeks,Customer,Central,Resolved
+C00759,2026-06-04,No response from the bank after multiple follow ups,Customer,North-East,Resolved
+C00760,2026-06-05,"Unable to complete UPI payment, app keeps showing pending",UPI,North-East,Escalated
+C00761,2026-06-05,"Unable to complete UPI payment, app keeps showing pending",UPI,North-East,Resolved
+C00762,2026-06-05,Fund transfer has been stuck in processing for two days,Failed,East,Closed
+C00763,2026-06-05,NEFT transfer failed and the amount was not refunded,Failed,North,Resolved
+C00764,2026-06-05,ATM transaction failed and cash was not dispensed,Failed,South,Pending
+C00765,2026-06-05,Card transaction got declined despite sufficient balance,Card,West,Closed
+C00766,2026-06-05,Credit card is not working at the POS terminal,Card,East,Resolved
+C00767,2026-06-05,An unauthorized transaction was made on my account,Fraud,East,Closed
+C00768,2026-06-05,My KYC verification was rejected without explanation,KYC,North-East,Pending
+C00769,2026-06-05,Loan EMI was deducted twice in the same month,Loan,East,Closed
+C00770,2026-06-05,Online banking dashboard shows an incorrect balance,Internet,East,Closed
+C00771,2026-06-05,Complaint has not been resolved even after weeks,Customer,North-East,Closed
+C00772,2026-06-06,UPI transaction failed but amount was debited from my account,UPI,East,Resolved
+C00773,2026-06-06,UPI transaction failed but amount was debited from my account,UPI,North,Escalated
+C00774,2026-06-06,UPI transaction failed but amount was debited from my account,UPI,North-East,Pending
+C00775,2026-06-06,Online payment failed during checkout but money was deducted,Failed,Central,Pending
+C00776,2026-06-06,Online payment failed during checkout but money was deducted,Failed,East,Closed
+C00777,2026-06-06,Fund transfer has been stuck in processing for two days,Failed,South,Closed
+C00778,2026-06-06,Credit card is not working at the POS terminal,Card,South,Closed
+C00779,2026-06-06,ATM machine swallowed my card during withdrawal,Card,North,Pending
+C00780,2026-06-06,ATM machine swallowed my card during withdrawal,Card,Central,Closed
+C00781,2026-06-06,An unauthorized transaction was made on my account,Fraud,North-East,Pending
+C00782,2026-06-06,Account got frozen due to pending KYC re-verification,KYC,North-East,Resolved
+C00783,2026-06-06,Loan application was rejected without a valid reason,Loan,Central,Pending
+C00784,2026-06-06,Loan EMI was deducted twice in the same month,Loan,East,Pending
+C00785,2026-06-06,Unable to login to net banking since yesterday,Internet,East,Closed
+C00786,2026-06-06,Net banking session keeps timing out during transfer,Internet,Central,Closed
+C00787,2026-06-06,Complaint has not been resolved even after weeks,Customer,Central,Resolved
+C00788,2026-06-06,No response from the bank after multiple follow ups,Customer,East,Closed
+C00789,2026-06-06,Branch staff was rude and unhelpful during my visit,Customer,North-East,Escalated
+C00790,2026-06-07,UPI transaction failed but amount was debited from my account,UPI,North-East,Pending
+C00791,2026-06-07,Money deducted but UPI transfer never reached the receiver,UPI,North,Pending
+C00792,2026-06-07,Money deducted but UPI transfer never reached the receiver,UPI,North,Pending
+C00793,2026-06-07,Money deducted but UPI transfer never reached the receiver,UPI,North-East,Pending
+C00794,2026-06-07,Fund transfer has been stuck in processing for two days,Failed,West,Pending
+C00795,2026-06-07,Fund transfer has been stuck in processing for two days,Failed,West,Pending
+C00796,2026-06-07,Fund transfer has been stuck in processing for two days,Failed,North-East,Pending
+C00797,2026-06-07,Credit card is not working at the POS terminal,Card,West,Escalated
+C00798,2026-06-07,Credit card is not working at the POS terminal,Card,South,Escalated
+C00799,2026-06-07,ATM machine swallowed my card during withdrawal,Card,Central,Resolved
+C00800,2026-06-07,An unauthorized transaction was made on my account,Fraud,West,Pending
+C00801,2026-06-07,Video KYC call kept failing during verification,KYC,Central,Closed
+C00802,2026-06-07,There has been a long delay in loan disbursement,Loan,West,Closed
+C00803,2026-06-07,Internet banking portal is not loading on any browser,Internet,North,Resolved
+C00804,2026-06-07,Internet banking portal is not loading on any browser,Internet,East,Resolved
+C00805,2026-06-07,Branch staff was rude and unhelpful during my visit,Customer,Central,Escalated
+C00806,2026-06-07,Branch staff was rude and unhelpful during my visit,Customer,West,Closed
+C00807,2026-06-08,UPI transaction failed but amount was debited from my account,UPI,Central,Resolved
+C00808,2026-06-08,Money deducted but UPI transfer never reached the receiver,UPI,Central,Escalated
+C00809,2026-06-08,UPI transaction failed but amount was debited from my account,UPI,North-East,Closed
+C00810,2026-06-08,"Unable to complete UPI payment, app keeps showing pending",UPI,West,Resolved
+C00811,2026-06-08,Online payment failed during checkout but money was deducted,Failed,East,Resolved
+C00812,2026-06-08,Fund transfer has been stuck in processing for two days,Failed,East,Escalated
+C00813,2026-06-08,NEFT transfer failed and the amount was not refunded,Failed,West,Resolved
+C00814,2026-06-08,Credit card is not working at the POS terminal,Card,North-East,Escalated
+C00815,2026-06-08,My card details were used without my permission,Fraud,South,Pending
+C00816,2026-06-08,I received a phishing call asking for OTP and lost money,Fraud,South,Resolved
+C00817,2026-06-08,Account got frozen due to pending KYC re-verification,KYC,Central,Escalated
+C00818,2026-06-08,Unable to update KYC documents through the online portal,KYC,East,Escalated
+C00819,2026-06-08,Account got frozen due to pending KYC re-verification,KYC,Central,Escalated
+C00820,2026-06-08,Loan application was rejected without a valid reason,Loan,South,Closed
+C00821,2026-06-08,Loan application was rejected without a valid reason,Loan,East,Pending
+C00822,2026-06-08,Internet banking portal is not loading on any browser,Internet,South,Pending
+C00823,2026-06-08,Net banking session keeps timing out during transfer,Internet,South,Closed
+C00824,2026-06-08,Online banking dashboard shows an incorrect balance,Internet,South,Escalated
+C00825,2026-06-08,Complaint has not been resolved even after weeks,Customer,West,Closed
+C00826,2026-06-08,Customer care executive is not responding to my complaint,Customer,North-East,Resolved
+C00827,2026-06-08,Complaint has not been resolved even after weeks,Customer,Central,Escalated
+C00828,2026-06-09,Money deducted but UPI transfer never reached the receiver,UPI,West,Closed
+C00829,2026-06-09,Money deducted but UPI transfer never reached the receiver,UPI,Central,Resolved
+C00830,2026-06-09,UPI transaction failed but amount was debited from my account,UPI,North-East,Closed
+C00831,2026-06-09,Money deducted but UPI transfer never reached the receiver,UPI,North,Closed
+C00832,2026-06-09,Fund transfer has been stuck in processing for two days,Failed,South,Closed
+C00833,2026-06-09,Card transaction got declined despite sufficient balance,Card,East,Escalated
+C00834,2026-06-09,Credit card is not working at the POS terminal,Card,Central,Closed
+C00835,2026-06-09,An unauthorized transaction was made on my account,Fraud,North,Resolved
+C00836,2026-06-09,Video KYC call kept failing during verification,KYC,North,Resolved
+C00837,2026-06-09,Unable to update KYC documents through the online portal,KYC,West,Closed
+C00838,2026-06-09,My KYC verification was rejected without explanation,KYC,West,Pending
+C00839,2026-06-09,Bank is charging a very high interest rate on my loan,Loan,North-East,Escalated
+C00840,2026-06-09,Bank is charging a very high interest rate on my loan,Loan,East,Resolved
+C00841,2026-06-09,Net banking session keeps timing out during transfer,Internet,East,Resolved
+C00842,2026-06-09,Net banking session keeps timing out during transfer,Internet,North-East,Pending
+C00843,2026-06-09,Unable to login to net banking since yesterday,Internet,West,Escalated
+C00844,2026-06-09,Branch staff was rude and unhelpful during my visit,Customer,West,Resolved
+C00845,2026-06-09,Customer care executive is not responding to my complaint,Customer,North,Pending
+C00846,2026-06-09,Complaint has not been resolved even after weeks,Customer,North,Pending
+C00847,2026-06-10,"Unable to complete UPI payment, app keeps showing pending",UPI,Central,Closed
+C00848,2026-06-10,UPI transaction failed but amount was debited from my account,UPI,North,Escalated
+C00849,2026-06-10,UPI transaction failed but amount was debited from my account,UPI,West,Pending
+C00850,2026-06-10,UPI PIN authentication keeps failing during payment,UPI,North,Pending
+C00851,2026-06-10,NEFT transfer failed and the amount was not refunded,Failed,North-East,Resolved
+C00852,2026-06-10,NEFT transfer failed and the amount was not refunded,Failed,East,Escalated
+C00853,2026-06-10,Credit card is not working at the POS terminal,Card,West,Pending
+C00854,2026-06-10,Credit card is not working at the POS terminal,Card,North,Resolved
+C00855,2026-06-10,I received a phishing call asking for OTP and lost money,Fraud,West,Escalated
+C00856,2026-06-10,I received a phishing call asking for OTP and lost money,Fraud,North-East,Pending
+C00857,2026-06-10,Video KYC call kept failing during verification,KYC,South,Resolved
+C00858,2026-06-10,My KYC verification was rejected without explanation,KYC,South,Resolved
+C00859,2026-06-10,There has been a long delay in loan disbursement,Loan,East,Closed
+C00860,2026-06-10,Loan EMI was deducted twice in the same month,Loan,South,Pending
+C00861,2026-06-10,Unable to login to net banking since yesterday,Internet,South,Escalated
+C00862,2026-06-10,Unable to login to net banking since yesterday,Internet,North-East,Escalated
+C00863,2026-06-10,Branch staff was rude and unhelpful during my visit,Customer,North-East,Closed
+C00864,2026-06-11,UPI transaction failed but amount was debited from my account,UPI,South,Closed
+C00865,2026-06-11,UPI PIN authentication keeps failing during payment,UPI,North,Pending
+C00866,2026-06-11,UPI PIN authentication keeps failing during payment,UPI,North-East,Resolved
+C00867,2026-06-11,NEFT transfer failed and the amount was not refunded,Failed,East,Escalated
+C00868,2026-06-11,Online payment failed during checkout but money was deducted,Failed,West,Closed
+C00869,2026-06-11,ATM transaction failed and cash was not dispensed,Failed,Central,Pending
+C00870,2026-06-11,My debit card was blocked without any reason given,Card,North,Resolved
+C00871,2026-06-11,My debit card was blocked without any reason given,Card,East,Pending
+C00872,2026-06-11,Video KYC call kept failing during verification,KYC,Central,Escalated
+C00873,2026-06-11,There has been a long delay in loan disbursement,Loan,West,Closed
+C00874,2026-06-11,Loan application was rejected without a valid reason,Loan,North-East,Pending
+C00875,2026-06-11,Unable to login to net banking since yesterday,Internet,East,Resolved
+C00876,2026-06-11,Internet banking portal is not loading on any browser,Internet,South,Escalated
+C00877,2026-06-11,Customer care executive is not responding to my complaint,Customer,East,Closed
+C00878,2026-06-11,Branch staff was rude and unhelpful during my visit,Customer,North,Pending
+C00879,2026-06-12,UPI PIN authentication keeps failing during payment,UPI,North,Closed
+C00880,2026-06-12,UPI transaction failed but amount was debited from my account,UPI,East,Pending
+C00881,2026-06-12,NEFT transfer failed and the amount was not refunded,Failed,North-East,Pending
+C00882,2026-06-12,My debit card was blocked without any reason given,Card,South,Closed
+C00883,2026-06-12,Card transaction got declined despite sufficient balance,Card,Central,Escalated
+C00884,2026-06-12,Credit card is not working at the POS terminal,Card,East,Pending
+C00885,2026-06-12,Fraudulent withdrawal happened from my savings account,Fraud,North-East,Resolved
+C00886,2026-06-12,An unauthorized transaction was made on my account,Fraud,East,Closed
+C00887,2026-06-12,My KYC verification was rejected without explanation,KYC,East,Resolved
+C00888,2026-06-12,Video KYC call kept failing during verification,KYC,West,Escalated
+C00889,2026-06-12,Internet banking portal is not loading on any browser,Internet,East,Pending
+C00890,2026-06-12,Net banking session keeps timing out during transfer,Internet,North,Resolved
+C00891,2026-06-12,Customer care executive is not responding to my complaint,Customer,North,Resolved
+C00892,2026-06-13,UPI transaction failed but amount was debited from my account,UPI,West,Escalated
+C00893,2026-06-13,UPI PIN authentication keeps failing during payment,UPI,South,Pending
+C00894,2026-06-13,Fund transfer has been stuck in processing for two days,Failed,South,Escalated
+C00895,2026-06-13,ATM machine swallowed my card during withdrawal,Card,North-East,Escalated
+C00896,2026-06-13,An unauthorized transaction was made on my account,Fraud,Central,Escalated
+C00897,2026-06-13,My KYC verification was rejected without explanation,KYC,South,Pending
+C00898,2026-06-13,Loan application was rejected without a valid reason,Loan,West,Resolved
+C00899,2026-06-13,There has been a long delay in loan disbursement,Loan,East,Escalated
+C00900,2026-06-13,Unable to login to net banking since yesterday,Internet,Central,Closed
+C00901,2026-06-13,Unable to login to net banking since yesterday,Internet,East,Pending
+C00902,2026-06-13,No response from the bank after multiple follow ups,Customer,North-East,Pending
+C00903,2026-06-13,Complaint has not been resolved even after weeks,Customer,East,Closed
+C00904,2026-06-14,"Unable to complete UPI payment, app keeps showing pending",UPI,South,Resolved
+C00905,2026-06-14,UPI PIN authentication keeps failing during payment,UPI,North,Pending
+C00906,2026-06-14,ATM transaction failed and cash was not dispensed,Failed,North-East,Resolved
+C00907,2026-06-14,ATM transaction failed and cash was not dispensed,Failed,North,Closed
+C00908,2026-06-14,ATM transaction failed and cash was not dispensed,Failed,North,Pending
+C00909,2026-06-14,Credit card is not working at the POS terminal,Card,West,Closed
+C00910,2026-06-14,My debit card was blocked without any reason given,Card,South,Escalated
+C00911,2026-06-14,My debit card was blocked without any reason given,Card,North,Pending
+C00912,2026-06-14,My card details were used without my permission,Fraud,North-East,Escalated
+C00913,2026-06-14,My card details were used without my permission,Fraud,North-East,Resolved
+C00914,2026-06-14,My KYC verification was rejected without explanation,KYC,Central,Pending
+C00915,2026-06-14,Video KYC call kept failing during verification,KYC,North,Resolved
+C00916,2026-06-14,Video KYC call kept failing during verification,KYC,North-East,Pending
+C00917,2026-06-14,Net banking session keeps timing out during transfer,Internet,East,Closed
+C00918,2026-06-14,Net banking session keeps timing out during transfer,Internet,East,Closed
+C00919,2026-06-14,Branch staff was rude and unhelpful during my visit,Customer,North,Pending
+C00920,2026-06-14,Branch staff was rude and unhelpful during my visit,Customer,Central,Resolved
+C00921,2026-06-15,UPI transaction failed but amount was debited from my account,UPI,South,Closed
+C00922,2026-06-15,UPI PIN authentication keeps failing during payment,UPI,East,Closed
+C00923,2026-06-15,ATM transaction failed and cash was not dispensed,Failed,South,Closed
+C00924,2026-06-15,ATM machine swallowed my card during withdrawal,Card,East,Resolved
+C00925,2026-06-15,My debit card was blocked without any reason given,Card,South,Escalated
+C00926,2026-06-15,An unauthorized transaction was made on my account,Fraud,South,Escalated
+C00927,2026-06-15,I received a phishing call asking for OTP and lost money,Fraud,North,Pending
+C00928,2026-06-15,Video KYC call kept failing during verification,KYC,Central,Resolved
+C00929,2026-06-15,Account got frozen due to pending KYC re-verification,KYC,East,Pending
+C00930,2026-06-15,Online banking dashboard shows an incorrect balance,Internet,Central,Pending
+C00931,2026-06-15,Unable to login to net banking since yesterday,Internet,West,Resolved
+C00932,2026-06-15,Customer care executive is not responding to my complaint,Customer,North,Resolved
+C00933,2026-06-16,"Unable to complete UPI payment, app keeps showing pending",UPI,South,Closed
+C00934,2026-06-16,Money deducted but UPI transfer never reached the receiver,UPI,North-East,Resolved
+C00935,2026-06-16,ATM transaction failed and cash was not dispensed,Failed,North,Resolved
+C00936,2026-06-16,NEFT transfer failed and the amount was not refunded,Failed,South,Closed
+C00937,2026-06-16,Online payment failed during checkout but money was deducted,Failed,North,Escalated
+C00938,2026-06-16,My debit card was blocked without any reason given,Card,West,Resolved
+C00939,2026-06-16,Video KYC call kept failing during verification,KYC,North-East,Closed
+C00940,2026-06-16,Video KYC call kept failing during verification,KYC,North,Closed
+C00941,2026-06-16,Video KYC call kept failing during verification,KYC,South,Escalated
+C00942,2026-06-16,Net banking session keeps timing out during transfer,Internet,East,Closed
+C00943,2026-06-16,Customer care executive is not responding to my complaint,Customer,Central,Pending
+C00944,2026-06-17,Money deducted but UPI transfer never reached the receiver,UPI,West,Closed
+C00945,2026-06-17,UPI PIN authentication keeps failing during payment,UPI,North,Resolved
+C00946,2026-06-17,Money deducted but UPI transfer never reached the receiver,UPI,West,Pending
+C00947,2026-06-17,UPI PIN authentication keeps failing during payment,UPI,South,Pending
+C00948,2026-06-17,UPI transaction failed but amount was debited from my account,UPI,West,Escalated
+C00949,2026-06-17,UPI PIN authentication keeps failing during payment,UPI,Central,Closed
+C00950,2026-06-17,ATM transaction failed and cash was not dispensed,Failed,West,Escalated
+C00951,2026-06-17,Online payment failed during checkout but money was deducted,Failed,North,Escalated
+C00952,2026-06-17,Credit card is not working at the POS terminal,Card,North,Escalated
+C00953,2026-06-17,My debit card was blocked without any reason given,Card,West,Escalated
+C00954,2026-06-17,Credit card is not working at the POS terminal,Card,South,Resolved
+C00955,2026-06-17,I received a phishing call asking for OTP and lost money,Fraud,East,Resolved
+C00956,2026-06-17,I received a phishing call asking for OTP and lost money,Fraud,Central,Closed
+C00957,2026-06-17,Unable to update KYC documents through the online portal,KYC,South,Pending
+C00958,2026-06-17,Account got frozen due to pending KYC re-verification,KYC,North-East,Escalated
+C00959,2026-06-17,My KYC verification was rejected without explanation,KYC,North-East,Escalated
+C00960,2026-06-17,Bank is charging a very high interest rate on my loan,Loan,Central,Pending
+C00961,2026-06-17,There has been a long delay in loan disbursement,Loan,Central,Escalated
+C00962,2026-06-17,Online banking dashboard shows an incorrect balance,Internet,North,Resolved
+C00963,2026-06-17,Branch staff was rude and unhelpful during my visit,Customer,Central,Pending
+C00964,2026-06-18,UPI PIN authentication keeps failing during payment,UPI,North,Escalated
+C00965,2026-06-18,"Unable to complete UPI payment, app keeps showing pending",UPI,South,Escalated
+C00966,2026-06-18,"Unable to complete UPI payment, app keeps showing pending",UPI,East,Resolved
+C00967,2026-06-18,UPI transaction failed but amount was debited from my account,UPI,South,Pending
+C00968,2026-06-18,ATM transaction failed and cash was not dispensed,Failed,North,Escalated
+C00969,2026-06-18,ATM machine swallowed my card during withdrawal,Card,Central,Resolved
+C00970,2026-06-18,Card transaction got declined despite sufficient balance,Card,East,Escalated
+C00971,2026-06-18,Credit card is not working at the POS terminal,Card,South,Closed
+C00972,2026-06-18,My card details were used without my permission,Fraud,North-East,Escalated
+C00973,2026-06-18,I received a phishing call asking for OTP and lost money,Fraud,North-East,Escalated
+C00974,2026-06-18,I received a phishing call asking for OTP and lost money,Fraud,North-East,Pending
+C00975,2026-06-18,My card details were used without my permission,Fraud,East,Escalated
+C00976,2026-06-18,Unable to update KYC documents through the online portal,KYC,North-East,Resolved
+C00977,2026-06-18,Video KYC call kept failing during verification,KYC,Central,Resolved
+C00978,2026-06-18,Net banking session keeps timing out during transfer,Internet,Central,Pending
+C00979,2026-06-18,Unable to login to net banking since yesterday,Internet,West,Pending
+C00980,2026-06-18,Net banking session keeps timing out during transfer,Internet,North-East,Resolved
+C00981,2026-06-18,No response from the bank after multiple follow ups,Customer,East,Pending
+C00982,2026-06-19,UPI transaction failed but amount was debited from my account,UPI,North-East,Escalated
+C00983,2026-06-19,UPI PIN authentication keeps failing during payment,UPI,North,Escalated
+C00984,2026-06-19,"Unable to complete UPI payment, app keeps showing pending",UPI,South,Resolved
+C00985,2026-06-19,Money deducted but UPI transfer never reached the receiver,UPI,East,Resolved
+C00986,2026-06-19,UPI transaction failed but amount was debited from my account,UPI,North,Closed
+C00987,2026-06-19,UPI PIN authentication keeps failing during payment,UPI,North-East,Closed
+C00988,2026-06-19,Fund transfer has been stuck in processing for two days,Failed,West,Closed
+C00989,2026-06-19,ATM machine swallowed my card during withdrawal,Card,North,Closed
+C00990,2026-06-19,Credit card is not working at the POS terminal,Card,South,Closed
+C00991,2026-06-19,An unauthorized transaction was made on my account,Fraud,East,Resolved
+C00992,2026-06-19,Fraudulent withdrawal happened from my savings account,Fraud,East,Resolved
+C00993,2026-06-19,Account got frozen due to pending KYC re-verification,KYC,South,Closed
+C00994,2026-06-19,Unable to update KYC documents through the online portal,KYC,North-East,Resolved
+C00995,2026-06-19,Loan application was rejected without a valid reason,Loan,East,Closed
+C00996,2026-06-19,Loan application was rejected without a valid reason,Loan,West,Pending
+C00997,2026-06-19,Online banking dashboard shows an incorrect balance,Internet,South,Resolved
+C00998,2026-06-19,Unable to login to net banking since yesterday,Internet,East,Pending
+C00999,2026-06-19,Internet banking portal is not loading on any browser,Internet,West,Escalated
+C01000,2026-06-19,No response from the bank after multiple follow ups,Customer,East,Pending
+C01001,2026-06-19,Customer care executive is not responding to my complaint,Customer,North,Closed
+C01002,2026-06-19,Complaint has not been resolved even after weeks,Customer,South,Resolved
+C01003,2026-06-20,UPI transaction failed but amount was debited from my account,UPI,West,Resolved
+C01004,2026-06-20,Money deducted but UPI transfer never reached the receiver,UPI,North-East,Closed
+C01005,2026-06-20,"Unable to complete UPI payment, app keeps showing pending",UPI,North,Resolved
+C01006,2026-06-20,"Unable to complete UPI payment, app keeps showing pending",UPI,South,Escalated
+C01007,2026-06-20,UPI transaction failed but amount was debited from my account,UPI,West,Resolved
+C01008,2026-06-20,Fund transfer has been stuck in processing for two days,Failed,West,Closed
+C01009,2026-06-20,ATM transaction failed and cash was not dispensed,Failed,North,Closed
+C01010,2026-06-20,Card transaction got declined despite sufficient balance,Card,West,Escalated
+C01011,2026-06-20,My card details were used without my permission,Fraud,North,Escalated
+C01012,2026-06-20,My card details were used without my permission,Fraud,West,Escalated
+C01013,2026-06-20,Account got frozen due to pending KYC re-verification,KYC,Central,Resolved
+C01014,2026-06-20,Unable to update KYC documents through the online portal,KYC,North-East,Resolved
+C01015,2026-06-20,Net banking session keeps timing out during transfer,Internet,Central,Closed
+C01016,2026-06-20,Internet banking portal is not loading on any browser,Internet,Central,Resolved
+C01017,2026-06-20,Online banking dashboard shows an incorrect balance,Internet,Central,Closed
+C01018,2026-06-20,Complaint has not been resolved even after weeks,Customer,Central,Pending
+C01019,2026-06-20,Complaint has not been resolved even after weeks,Customer,East,Resolved
+C01020,2026-06-20,Complaint has not been resolved even after weeks,Customer,North-East,Resolved
+C01021,2026-06-21,"Unable to complete UPI payment, app keeps showing pending",UPI,North,Closed
+C01022,2026-06-21,"Unable to complete UPI payment, app keeps showing pending",UPI,South,Pending
+C01023,2026-06-21,"Unable to complete UPI payment, app keeps showing pending",UPI,South,Resolved
+C01024,2026-06-21,UPI PIN authentication keeps failing during payment,UPI,North,Closed
+C01025,2026-06-21,"Unable to complete UPI payment, app keeps showing pending",UPI,North-East,Pending
+C01026,2026-06-21,Money deducted but UPI transfer never reached the receiver,UPI,East,Resolved
+C01027,2026-06-21,Fund transfer has been stuck in processing for two days,Failed,Central,Closed
+C01028,2026-06-21,Card transaction got declined despite sufficient balance,Card,East,Closed
+C01029,2026-06-21,My debit card was blocked without any reason given,Card,North-East,Closed
+C01030,2026-06-21,My debit card was blocked without any reason given,Card,West,Pending
+C01031,2026-06-21,An unauthorized transaction was made on my account,Fraud,North,Resolved
+C01032,2026-06-21,Fraudulent withdrawal happened from my savings account,Fraud,Central,Escalated
+C01033,2026-06-21,Account got frozen due to pending KYC re-verification,KYC,West,Closed
+C01034,2026-06-21,Video KYC call kept failing during verification,KYC,North,Pending
+C01035,2026-06-21,Account got frozen due to pending KYC re-verification,KYC,West,Pending
+C01036,2026-06-21,There has been a long delay in loan disbursement,Loan,North,Closed
+C01037,2026-06-21,Loan EMI was deducted twice in the same month,Loan,North-East,Pending
+C01038,2026-06-21,Online banking dashboard shows an incorrect balance,Internet,East,Escalated
+C01039,2026-06-21,No response from the bank after multiple follow ups,Customer,East,Escalated
+C01040,2026-06-22,UPI PIN authentication keeps failing during payment,UPI,North-East,Resolved
+C01041,2026-06-22,"Unable to complete UPI payment, app keeps showing pending",UPI,South,Escalated
+C01042,2026-06-22,UPI PIN authentication keeps failing during payment,UPI,East,Escalated
+C01043,2026-06-22,UPI PIN authentication keeps failing during payment,UPI,Central,Resolved
+C01044,2026-06-22,"Unable to complete UPI payment, app keeps showing pending",UPI,West,Pending
+C01045,2026-06-22,Fund transfer has been stuck in processing for two days,Failed,Central,Escalated
+C01046,2026-06-22,NEFT transfer failed and the amount was not refunded,Failed,Central,Pending
+C01047,2026-06-22,Card transaction got declined despite sufficient balance,Card,North-East,Closed
+C01048,2026-06-22,An unauthorized transaction was made on my account,Fraud,South,Pending
+C01049,2026-06-22,I received a phishing call asking for OTP and lost money,Fraud,North,Pending
+C01050,2026-06-22,Video KYC call kept failing during verification,KYC,North,Escalated
+C01051,2026-06-22,Unable to update KYC documents through the online portal,KYC,East,Escalated
+C01052,2026-06-22,There has been a long delay in loan disbursement,Loan,North-East,Resolved
+C01053,2026-06-22,Unable to login to net banking since yesterday,Internet,South,Escalated
+C01054,2026-06-22,Online banking dashboard shows an incorrect balance,Internet,Central,Closed
+C01055,2026-06-22,Internet banking portal is not loading on any browser,Internet,West,Escalated
+C01056,2026-06-22,Branch staff was rude and unhelpful during my visit,Customer,East,Resolved
+C01057,2026-06-22,No response from the bank after multiple follow ups,Customer,North,Closed
+C01058,2026-06-23,"Unable to complete UPI payment, app keeps showing pending",UPI,Central,Pending
+C01059,2026-06-23,"Unable to complete UPI payment, app keeps showing pending",UPI,North-East,Pending
+C01060,2026-06-23,"Unable to complete UPI payment, app keeps showing pending",UPI,East,Closed
+C01061,2026-06-23,UPI transaction failed but amount was debited from my account,UPI,North-East,Resolved
+C01062,2026-06-23,Online payment failed during checkout but money was deducted,Failed,North-East,Pending
+C01063,2026-06-23,NEFT transfer failed and the amount was not refunded,Failed,South,Escalated
+C01064,2026-06-23,Card transaction got declined despite sufficient balance,Card,North-East,Escalated
+C01065,2026-06-23,ATM machine swallowed my card during withdrawal,Card,West,Escalated
+C01066,2026-06-23,ATM machine swallowed my card during withdrawal,Card,East,Pending
+C01067,2026-06-23,Fraudulent withdrawal happened from my savings account,Fraud,North-East,Closed
+C01068,2026-06-23,An unauthorized transaction was made on my account,Fraud,North,Escalated
+C01069,2026-06-23,Fraudulent withdrawal happened from my savings account,Fraud,East,Resolved
+C01070,2026-06-23,My KYC verification was rejected without explanation,KYC,East,Escalated
+C01071,2026-06-23,Account got frozen due to pending KYC re-verification,KYC,East,Escalated
+C01072,2026-06-23,Account got frozen due to pending KYC re-verification,KYC,South,Pending
+C01073,2026-06-23,Bank is charging a very high interest rate on my loan,Loan,North,Closed
+C01074,2026-06-23,Loan EMI was deducted twice in the same month,Loan,North-East,Pending
+C01075,2026-06-23,Unable to login to net banking since yesterday,Internet,North-East,Closed
+C01076,2026-06-23,Net banking session keeps timing out during transfer,Internet,East,Closed
+C01077,2026-06-23,Online banking dashboard shows an incorrect balance,Internet,West,Resolved
+C01078,2026-06-23,Branch staff was rude and unhelpful during my visit,Customer,East,Pending
+C01079,2026-06-23,Complaint has not been resolved even after weeks,Customer,North-East,Escalated
+C01080,2026-06-23,No response from the bank after multiple follow ups,Customer,South,Pending
